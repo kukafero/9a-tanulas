@@ -1,5 +1,5 @@
 {
- "_megjegyzes": "Az órarend a 2026-10-02-i bejegyzés képe alapján (tanárnevek nélkül). A/B-hét: az 'anchor' hétfővel kezdődő hét 'anchorWeek' típusú, utána hetente váltakozik.",
+ "_megjegyzes": "Az órarend a 2026-10-02-i kép alapján (tanárnevek nélkül), 2026-12-11-i változással: A-héten szerda, csütörtök, péntek. A/B-hét: az 'anchor' hétfővel kezdődő hét 'anchorWeek' típusú, utána hetente váltakozik.",
  "anchor": "2026-12-07",
  "anchorWeek": "B",
  "slots": [
@@ -12,7 +12,7 @@
  ],
  "weeks": {
   "A": {
-   "2": [
+   "3": [
     "Biológia",
     "Biológia",
     "Kémia",
@@ -20,7 +20,7 @@
     "Földrajz",
     "Földrajz"
    ],
-   "3": [
+   "4": [
     "Fizika",
     "Fizika",
     "Digitális kultúra",
