@@ -65,7 +65,7 @@ def topic_page(t):
         o.append(f'<div class="deadline"><strong>⏰ Határidő: {hdate(d["date"])}</strong><br>{d["text"]}</div>')
     nav = ['<a class="btn" href="#mirol">Miről szól?</a>', '<a class="btn" href="#gyakorlas">Gyakorlás</a>']
     if t.get("homework"):
-        nav.append('<a class="btn" href="#hazi">Segítség a házihoz</a>')
+        nav.append(f'<a class="btn" href="#hazi">{esc(t["homework"].get("nav", "Segítség a házihoz"))}</a>')
     o.append('<nav class="jump" aria-label="Részek">' + "".join(nav) + '</nav>')
     # Miről szól
     o.append('<section id="mirol"><h2>Miről szól?</h2>')
@@ -95,7 +95,7 @@ def topic_page(t):
     # Házi
     hw = t.get("homework")
     if hw:
-        o.append('<section id="hazi"><h2>Segítség a házi feladathoz</h2>')
+        o.append(f'<section id="hazi"><h2>{esc(hw.get("title", "Segítség a házi feladathoz"))}</h2>')
         note = hw.get("note") or ('✍️ <strong>Fontos:</strong> a tanár <strong>kézzel írt</strong> megoldást kér. '
                  'Ez az oldal csak abban segít, hogy megértsd a feladatot. Olvasd el, gondold végig, aztán '
                  '<strong>a saját szavaiddal, kézzel</strong> írd le a füzetedbe vagy a feladatlapra. Ne másold ki és ne nyomtasd ki beadásra.')

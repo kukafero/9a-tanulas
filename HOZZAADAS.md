@@ -16,6 +16,7 @@ Minden téma egy JSON-fájl a `content/` mappában. Ebből készülnek az oldala
      - `{"type":"fill","q":"…","answers":["jó válasz","másik elfogadott"],"explain":"…"}` (kis- és nagybetű, ékezet nem számít)
      - `{"type":"match","q":"…","pairs":[["bal","jobb"],["bal","jobb"]],"explain":"…"}`
    - `homework` (ha házi feladat): `intro`, `tasks` (`n`, `ask`, `how`, `hints`, `steps`); `note` nem kötelező
+     - `title` és `nav` sem kötelező: a rész címe és a gomb felirata (alapból „Segítség a házi feladathoz” / „Segítség a házihoz”, beadandónál pl. „Segítség a beadandóhoz”)
    - `deadline` (ha van határidő): `{"date":"ÉÉÉÉ-HH-NN","text":"…","short":"…"}`
 3. A tároló gyökerében futtasd: `python3 tools/build.py`
    Ez elkészíti a `temak/<id>.html` oldalt, frissíti az `index.html`-t és a `data/anyagok.json`-t.
