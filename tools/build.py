@@ -161,7 +161,7 @@ def index_page(topics, hirek, orarend):
     o.append('<div class="handwrite">✍️ A házi feladatokat <strong>kézzel</strong> kell megírni. Ez az oldal a megértésben segít, nem beadásra való.</div>')
     o.append('<nav class="jump" aria-label="Gyors elérés"><a class="btn" href="#ezen-a-heten">📅 Ezen a héten</a>'
              '<a class="btn" href="#hirek">📰 Hírek</a><a class="btn" href="#hataridok">⏰ Határidők</a>'
-             '<a class="btn" href="#tantargyak">📚 Tantárgyak</a><a class="btn" href="orarend.html">🗓️ Órarend</a></nav>')
+             '<a class="btn" href="#tantargyak">📚 Tantárgyak</a><a class="btn" href="orarend.html">🗓️ Órarend</a><a class="btn" href="9a-tanulas.apk" download>📱 Android app (APK)</a></nav>')
     o.append(week_card())
     # Hírek
     o.append('<section id="hirek"><h2>📰 Közérdekű infók, hírek</h2>')
