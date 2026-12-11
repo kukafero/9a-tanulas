@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-11",
+  "type": "orarend-valtozas",
+  "title": "Ma (december 11., péntek) elmarad a matekóra",
+  "text": "A tanár hivatalos elfoglaltság miatt ma nem tud órát tartani. Kérte, hogy ne menjünk be; az órát később pótolják."
+ },
+ {
+  "date": "2026-12-11",
   "type": "kozlemeny",
   "title": "Új angol félévi beadandó (Worksheet)",
   "text": "Az első félévhez szükséges angol feladatlap. Ki kell nyomtatni és kézzel kitölteni, majd leadni a titkárságon, vagy a teljes lapot beszkennelve e-mailben elküldeni a titkárságnak (elmosódott fotót vagy csak a válaszokat nem fogadnak el). Határidőt még nem adtak meg.",
