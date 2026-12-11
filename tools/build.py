@@ -38,6 +38,7 @@ def head(title, css):
 <title>{esc(title)}</title>
 <link rel="stylesheet" href="{css}">
 <link rel="icon" href="{css.replace('style.css', 'favicon.svg')}" type="image/svg+xml">
+<script data-goatcounter="https://9a-tanulas.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 """
