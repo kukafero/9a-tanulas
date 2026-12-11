@@ -1,0 +1,184 @@
+{
+ "id": "kozepkori-kultura",
+ "subject": "tortenelem",
+ "date": "2026-12-06",
+ "title": "A középkori kultúra",
+ "lead": "A középkor kb. ezer évig tartott (476–1492). A kultúrát, az irodalmat és a művészetet a <strong>keresztény egyház</strong> határozta meg. Ekkor születtek az első magyar nyelvű írások is.",
+ "sections": [
+  {
+   "h": "Mikor volt a középkor?",
+   "html": "<p><strong>476</strong>: a Nyugatrómai Birodalom bukása – <strong>1492</strong>: Amerika felfedezése. A rabszolgatartó társadalom helyét a <strong>feudalizmus</strong> vette át. Az 5–9. századot „sötét középkornak” is hívják, mert a népvándorlás idején visszaesett a műveltség.</p>"
+  },
+  {
+   "h": "A kereszténység és az egyház szerepe",
+   "html": "<p>A kereszténység először a szegények és rabszolgák közt terjedt, mert azt tanította: <strong>Isten előtt minden ember egyenlő</strong>, és az emberölés halálos bűn. Az egyház hirdette a rendet és a műveltséget, de az uralkodók érdekét is védte: azt tanította, hogy a király hatalma Istentől van, a jobbágyok pedig türelemmel viseljék a sorsukat. A középpontban <strong>Isten és a túlvilág</strong> állt.</p>"
+  },
+  {
+   "h": "Irodalom",
+   "html": "<ul><li><strong>Ókeresztény irodalom</strong> (2–8. sz., görög és latin nyelven): az egyházatyák írásai – bibliafordítások, prédikációk, legendák, himnuszok. Pl. <strong>Szent Ágoston: Vallomások</strong> (397–400) – önvallomás arról, hogyan tért meg.</li><li><strong>Virágzó középkor</strong> (12–13. sz.): 1. latin nyelvű egyházi irodalom (himnusz, legenda); 2. <strong>vágánsköltészet</strong> – vándordiákok szabadszájú, vidám versei, amelyek bírálják a hatalmat; 3. <strong>lovagi költészet</strong> – szerelmi líra, lovagregények.</li><li><strong>Mária-kultusz</strong> (12–13. sz.): siratóénekek (planctus), amelyekben Mária földi anyaként siratja fiát. Pl. Jacopone da Todi: <em>Stabat mater</em>.</li></ul>"
+  },
+  {
+   "h": "Az első magyar nyelvű szövegek",
+   "html": "<div class='tbl'><table><tr><th>Mű</th><th>Kor</th><th>Miről szól?</th></tr><tr><td><strong>Halotti beszéd és könyörgés</strong></td><td>1200 körül</td><td>Temetési prédikáció: a halált senki sem kerülheti el; a bűn Ádámtól ered. Híres sora: „halálnak halálával halsz” (figura etymologica).</td></tr><tr><td><strong>Ómagyar Mária-siralom</strong></td><td>1300 körül</td><td>Az első magyar nyelvű vers. Mária egyes szám első személyben (E/1.) siratja a keresztre feszített Jézust.</td></tr></table></div>"
+  },
+  {
+   "h": "Művészet",
+   "html": "<div class='tbl'><table><tr><th>Román stílus (11–12. sz.)</th><th>Gótikus stílus (12. sz. végétől)</th></tr><tr><td>vastag falak, zömök oszlopok, <strong>félköríves</strong> boltívek, kis, keskeny ablakok – olyan, mint egy vár</td><td>karcsú oszlopok, <strong>csúcsíves</strong> ablakok, színes üvegablakok (rózsaablak), díszes kapuk, szobrok – magasba tör</td></tr></table></div><p><strong>Zene:</strong> egyházi – <strong>gregorián ének</strong> (latin szöveg, egy szólam, hangszer nélkül; Gergely pápáról kapta a nevét); világi – <strong>trubadúrének</strong> (lovagi szerelmi dalok).</p>"
+  }
+ ],
+ "terms": [
+  [
+   "Feudalizmus",
+   "A középkori társadalmi rend (földesúr és jobbágy)."
+  ],
+  [
+   "Legenda",
+   "Szentek életéről szóló történet."
+  ],
+  [
+   "Himnusz",
+   "Istent vagy szentet dicsőítő ének."
+  ],
+  [
+   "Vágáns",
+   "Vándordiák-költő."
+  ],
+  [
+   "Planctus",
+   "Siratóének."
+  ],
+  [
+   "Gregorián ének",
+   "Egyszólamú, latin nyelvű, kíséret nélküli egyházi ének."
+  ]
+ ],
+ "remember": [
+  "Középkor: <strong>476–1492</strong>.",
+  "Első magyar nyelvű szöveg: <strong>Halotti beszéd</strong> (kb. 1200).",
+  "Első magyar vers: <strong>Ómagyar Mária-siralom</strong> (kb. 1300).",
+  "Román = félkörív; gótika = csúcsív."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Melyik esemény jelzi a középkor kezdetét?",
+   "options": [
+    "Amerika felfedezése",
+    "a Nyugatrómai Birodalom bukása (476)",
+    "Trója eleste",
+    "Krisztus születése"
+   ],
+   "answer": 1,
+   "explain": "476 – a Nyugatrómai Birodalom bukása."
+  },
+  {
+   "type": "fill",
+   "q": "Melyik évben ért véget a középkor (Amerika felfedezése)?",
+   "answers": [
+    "1492"
+   ],
+   "explain": "1492, Kolumbusz útja."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik az első magyar nyelvű vers?",
+   "options": [
+    "Halotti beszéd",
+    "Ómagyar Mária-siralom",
+    "Stabat mater",
+    "Vallomások"
+   ],
+   "answer": 1,
+   "explain": "Az Ómagyar Mária-siralom (kb. 1300). A Halotti beszéd prózai szöveg."
+  },
+  {
+   "type": "tf",
+   "q": "A Halotti beszéd egy temetési prédikáció.",
+   "answer": true,
+   "explain": "Kb. 1200-ból, temetéskor hangzott el."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd!",
+   "pairs": [
+    [
+     "román stílus",
+     "félköríves boltív, vastag falak"
+    ],
+    [
+     "gótikus stílus",
+     "csúcsív, színes üvegablakok"
+    ],
+    [
+     "gregorián ének",
+     "egyszólamú egyházi ének"
+    ],
+    [
+     "trubadúrének",
+     "lovagi szerelmi dal"
+    ]
+   ],
+   "explain": "Ezek a középkori művészet jellemzői."
+  },
+  {
+   "type": "mc",
+   "q": "Ki írta a Vallomásokat?",
+   "options": [
+    "Szent Ágoston",
+    "Pál apostol",
+    "Gergely pápa",
+    "Szent Jeromos"
+   ],
+   "answer": 0,
+   "explain": "Szent Ágoston, 397–400 között."
+  },
+  {
+   "type": "tf",
+   "q": "A vágánsköltészet komoly, vallásos himnuszokból állt.",
+   "answer": false,
+   "explain": "Vidám, szabadszájú diákversek voltak, amelyek bírálták a hatalmat."
+  },
+  {
+   "type": "mc",
+   "q": "Miért terjedt gyorsan a kereszténység a szegények között?",
+   "options": [
+    "mert gazdagságot ígért",
+    "mert azt tanította, hogy Isten előtt mindenki egyenlő",
+    "mert kötelező volt",
+    "mert latinul szólt"
+   ],
+   "answer": 1,
+   "explain": "Az egyenlőség tanítása vonzó volt a szegényeknek."
+  },
+  {
+   "type": "mc",
+   "q": "Milyen személyben szólal meg Mária az Ómagyar Mária-siralomban?",
+   "options": [
+    "E/1. (én)",
+    "E/3. (ő)",
+    "T/1. (mi)",
+    "T/3. (ők)"
+   ],
+   "answer": 0,
+   "explain": "Mária maga beszél: egyes szám első személyben."
+  },
+  {
+   "type": "tf",
+   "q": "A gótikus templomok csúcsíves ablakokkal, magasba törő formákkal épültek.",
+   "answer": true,
+   "explain": "A román stílus zömök, a gótikus karcsú és magas."
+  },
+  {
+   "type": "mc",
+   "q": "Mi a planctus?",
+   "options": [
+    "siratóének",
+    "lovagregény",
+    "templom",
+    "prédikáció"
+   ],
+   "answer": 0,
+   "explain": "Planctus = siratóének, pl. a Mária-siralmak."
+  }
+ ]
+}

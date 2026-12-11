@@ -1,0 +1,180 @@
+{
+ "id": "mufajok",
+ "subject": "magyar",
+ "date": "2026-10-11",
+ "title": "Műnemek és műfajok",
+ "lead": "Az irodalmi műveket csoportokba soroljuk. A három nagy csoport a <strong>műnem</strong>: epika, líra, dráma. Ezeken belül vannak a kisebb csoportok, a <strong>műfajok</strong>.",
+ "sections": [
+  {
+   "h": "Mi a műnem és mi a műfaj?",
+   "html": "<p>Gondolj egy könyvtárra. A polcokat először nagy csoportokra osztjuk, ezek a <strong>műnemek</strong>. Egy-egy polcon belül kisebb csoportok vannak, ezek a <strong>műfajok</strong>. Például a regény és a mese is az epikához tartozik, de két külön műfaj.</p>"
+  },
+  {
+   "h": "1. Epika – történetet mesél",
+   "html": "<p>Az <strong>epika</strong> szó görög eredetű, jelentése: <em>elbeszélni, elmondani</em>. Az epikus műben van <strong>cselekmény</strong> (történés), vannak <strong>szereplők</strong>, <strong>helyszín</strong> és <strong>idő</strong>. Homérosz korában, Kr. e. 8–7. században alakult ki.</p><p>Csoportosíthatjuk:</p><ul><li><strong>eredet szerint:</strong> népköltészet (a nép alkotta, pl. népmese, monda) vagy műköltészet (egy ismert író alkotta, pl. műmese)</li><li><strong>forma szerint:</strong> verses epika (pl. eposz, elbeszélő költemény) vagy prózai epika (pl. mese, regény)</li><li><strong>terjedelem szerint:</strong> nagyepika (hosszú, több szálon fut, sok szereplő: regény, eposz) vagy kisepika (rövid, egy szálon fut, kevés szereplő: novella, mítosz)</li></ul><p>Az <strong>eposz</strong> az első írott műfaj: nagyon hosszú, verses elbeszélés, amelyben rendkívüli hősök az istenek segítségével nagy tetteket hajtanak végre.</p>"
+  },
+  {
+   "h": "2. Líra – érzéseket fejez ki",
+   "html": "<p>A <strong>líra</strong> a görög <em>lüra</em> (lant, pengetős hangszer) szóból jön, mert régen zenekísérettel adták elő. Az ókori görögöknél alakult ki, Kr. e. 7–6. század táján. A líra középpontjában <strong>az ember belső világa</strong> áll: érzések, gondolatok, élmények. Jellemzője: érzelmes, tömör, képszerű, többféleképpen érthető.</p><p>Lírai műfajok például: dal, himnusz, óda, epigramma, elégia, rapszódia, ekloga, ars poetica, szonett, zsoltár.</p>"
+  },
+  {
+   "h": "3. Dráma – színpadra írták",
+   "html": "<p>A <strong>dráma</strong> színpadra szánt mű. Nem elmeséli a történetet, hanem a szereplők <strong>párbeszédeiből</strong> ismerjük meg. A klasszikus drámában hármas egység van: egy <strong>helyszín</strong>, rövid <strong>idő</strong>, egy egységes <strong>cselekmény</strong>.</p>"
+  },
+  {
+   "h": "4. Átmeneti műfajok – mindegyikből van bennük",
+   "html": "<ul><li><strong>Ballada:</strong> rövid, verses történet, többnyire tragikus (szomorú) eseményről. Van benne történet (epika), érzelem (líra) és párbeszéd (dráma). Tömör, szaggatott, vannak benne homályos, ki nem mondott részek: ez a <em>balladai homály</em>.</li><li><strong>Költői levél:</strong> versben írt levél valódi vagy kitalált személyhez, de a nyilvánosságnak szól.</li><li><strong>Elbeszélő költemény:</strong> versben elmesélt történet.</li></ul>"
+  }
+ ],
+ "terms": [
+  [
+   "Műnem",
+   "A legnagyobb csoport: epika, líra, dráma."
+  ],
+  [
+   "Műfaj",
+   "A műnemen belüli kisebb csoport (pl. regény, óda, tragédia)."
+  ],
+  [
+   "Epika",
+   "Elbeszélő műnem: történetet mesél el."
+  ],
+  [
+   "Líra",
+   "Érzelmeket, gondolatokat kifejező műnem."
+  ],
+  [
+   "Dráma",
+   "Színpadra szánt, párbeszédes műnem."
+  ],
+  [
+   "Balladai homály",
+   "A balladában szándékosan ki nem mondott, homályos részek."
+  ]
+ ],
+ "remember": [
+  "3 műnem: <strong>epika, líra, dráma</strong>.",
+  "Az eposz az első írott műfaj.",
+  "A ballada mindhárom műnem jellemzőit hordozza."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Melyik NEM műnem?",
+   "options": [
+    "epika",
+    "líra",
+    "regény",
+    "dráma"
+   ],
+   "answer": 2,
+   "explain": "A regény műfaj, az epikához tartozik."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent az 'epika' szó?",
+   "options": [
+    "lant",
+    "elbeszélni, elmondani",
+    "színpad",
+    "ének"
+   ],
+   "answer": 1,
+   "explain": "Az epika történetet mond el."
+  },
+  {
+   "type": "mc",
+   "q": "Honnan kapta a nevét a líra?",
+   "options": [
+    "egy pengetős hangszerről, a lantról",
+    "egy görög költőről",
+    "egy városról",
+    "a dráma szóból"
+   ],
+   "answer": 0,
+   "explain": "A görög 'lüra' lantot jelent, régen zenével adták elő a verseket."
+  },
+  {
+   "type": "tf",
+   "q": "A drámában a történetet egy elbeszélő meséli el.",
+   "answer": false,
+   "explain": "A drámában a szereplők párbeszédeiből (és monológjaiból) ismerjük meg a történetet."
+  },
+  {
+   "type": "tf",
+   "q": "A ballada mindhárom műnem jellemzőit tartalmazza.",
+   "answer": true,
+   "explain": "Van benne történet, érzelem és párbeszéd is."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik műfaj kisepikai?",
+   "options": [
+    "regény",
+    "eposz",
+    "novella",
+    "óda"
+   ],
+   "answer": 2,
+   "explain": "A novella rövid, egy szálon fut, kevés szereplővel."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a műfajt a műnemmel!",
+   "pairs": [
+    [
+     "óda",
+     "líra"
+    ],
+    [
+     "tragédia",
+     "dráma"
+    ],
+    [
+     "regény",
+     "epika"
+    ]
+   ],
+   "explain": "Az óda érzelmes vers, a tragédia színdarab, a regény hosszú elbeszélés."
+  },
+  {
+   "type": "fill",
+   "q": "Mi a neve a balladában a homályos, ki nem mondott részeknek? (balladai ...)",
+   "answers": [
+    "homály",
+    "balladai homály"
+   ],
+   "explain": "Balladai homály: az olvasónak kell kitalálnia, mi történt."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik az első írott műfaj?",
+   "options": [
+    "novella",
+    "eposz",
+    "szonett",
+    "komédia"
+   ],
+   "answer": 1,
+   "explain": "Az eposz jelent meg elsőként az írott műfajok közül (pl. Homérosz művei)."
+  },
+  {
+   "type": "tf",
+   "q": "A népmese népköltészeti alkotás.",
+   "answer": true,
+   "explain": "A népmesét nem egy ismert szerző írta, hanem a nép szájhagyománya őrizte meg."
+  },
+  {
+   "type": "mc",
+   "q": "Mi a klasszikus dráma hármas egysége?",
+   "options": [
+    "kezdet, közép, vég",
+    "tér, idő, cselekmény",
+    "ének, tánc, szöveg",
+    "hős, ellenfél, segítő"
+   ],
+   "answer": 1,
+   "explain": "Egy helyszín, rövid idő és egységes cselekmény."
+  }
+ ]
+}

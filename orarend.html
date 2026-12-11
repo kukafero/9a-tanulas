@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#121417">
+<title>Órarend – 9. osztály</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top"><a class="btn back" href="index.html">← Főoldal</a></header>
+<main><h1>🗓️ Órarend</h1>
+<p class="lead">Az órák 16:00 és 20:10 között vannak, kéthetente váltakozva: <strong>A-hét</strong> és <strong>B-hét</strong>. A tantárgyak az osztálynak küldött hivatalos órarend alapján.</p>
+<section id="ezen-a-heten" class="week" aria-live="polite"><h2>📅 Ezen a héten</h2><div id="week-box"><p>Az órarend kiszámításához a JavaScriptnek bekapcsolva kell lennie. Nézd meg az <a href="orarend.html">órarendet</a>.</p></div><p class="small">Az A/B hét automatikusan számolódik. Szünetek és ünnepek eltolhatják a sorrendet – <strong>mindig az osztálycsoportban megírt információ a döntő.</strong></p></section>
+<section id="het-A" class="tt"><h2>A-hét</h2><div class="tbl"><table class="timetable"><tr><th>Idő</th><th>Kedd</th><th>Szerda</th><th>Péntek</th></tr>
+<tr><td class="slot">16:00–16:40</td><td>Biológia</td><td>Fizika</td><td>Angol nyelv</td></tr>
+<tr><td class="slot">16:40–17:20</td><td>Biológia</td><td>Fizika</td><td>Angol nyelv</td></tr>
+<tr><td class="slot">17:25–18:05</td><td>Kémia</td><td>Digitális kultúra</td><td>Angol nyelv</td></tr>
+<tr><td class="slot">18:05–18:45</td><td>Kémia</td><td>Digitális kultúra</td><td>Angol nyelv</td></tr>
+<tr><td class="slot">18:50–19:30</td><td>Földrajz</td><td>Történelem</td><td>Angol nyelv</td></tr>
+<tr><td class="slot">19:30–20:10</td><td>Földrajz</td><td>Történelem</td><td>Angol nyelv</td></tr>
+</table></div></section>
+<section id="het-B" class="tt"><h2>B-hét</h2><div class="tbl"><table class="timetable"><tr><th>Idő</th><th>Kedd</th><th>Szerda</th><th>Péntek</th></tr>
+<tr><td class="slot">16:00–16:40</td><td>Magyar nyelv és irodalom</td><td>Történelem</td><td>Matematika</td></tr>
+<tr><td class="slot">16:40–17:20</td><td>Magyar nyelv és irodalom</td><td>Történelem</td><td>Matematika</td></tr>
+<tr><td class="slot">17:25–18:05</td><td>Magyar nyelv és irodalom</td><td>Osztályközösség-építés</td><td>Matematika</td></tr>
+<tr><td class="slot">18:05–18:45</td><td>Magyar nyelv és irodalom</td><td>Osztályközösség-építés</td><td>Matematika</td></tr>
+<tr><td class="slot">18:50–19:30</td><td>Magyar nyelv és irodalom</td><td>–</td><td>Matematika</td></tr>
+<tr><td class="slot">19:30–20:10</td><td>Magyar nyelv és irodalom</td><td>–</td><td>Matematika</td></tr>
+</table></div></section>
+<p class="small">Szünetek, ünnepek és elmaradó órák miatt változhat. Mindig az osztálycsoportban megírt információ a döntő.</p>
+<section id="valtozasok"><h2>Órarend-változások</h2>
+<ul class="hir-list"><li class="hir t-orarend-valtozas" data-type="orarend-valtozas"><span class="h-meta">2026. november 17. · Órarend-változás</span><strong class="h-title">Elmaradt a földrajzóra</strong><span class="h-text">A november 17-i (keddi) földrajzóra elmaradt.</span></li>
+<li class="hir t-orarend-valtozas" data-type="orarend-valtozas"><span class="h-meta">2026. november 4. · Órarend-változás</span><strong class="h-title">Elmaradt az angolóra</strong><span class="h-text">Azon a héten pénteken nem volt angolóra; a tananyagot feltöltötte a tanár. <a href="temak/angol-alapnyelvtan.html">Részletek →</a></span></li>
+<li class="hir t-orarend-valtozas" data-type="orarend-valtozas"><span class="h-meta">2026. október 2. · Órarend-változás</span><strong class="h-title">Indul a jelenléti oktatás</strong><span class="h-text">A következő héttől (október 5.) jelenléti oktatás az iskolában. Az első hét B-hét volt. A tanár kérte, hogy aki teheti, járjon be az órákra.</span></li>
+<li class="hir t-orarend-valtozas" data-type="orarend-valtozas"><span class="h-meta">2026. október 2. · Órarend-változás</span><strong class="h-title">Keddi magyaróra 16:30-kor</strong><span class="h-text">Az első jelenléti héten a keddi magyaróra kivételesen 16:30-kor kezdődött 16:00 helyett.</span></li></ul></section>
+<p class="bottomnav"><a class="btn back" href="index.html">← Vissza a főoldalra</a></p></main>
+<footer><p>Nem hivatalos, saját készítésű tanulási segédlet.</p></footer>
+<script type="application/json" id="orarend-data">{"_megjegyzes": "Az órarend a 2026-10-02-i bejegyzés képe alapján (tanárnevek nélkül). A/B-hét: az 'anchor' hétfővel kezdődő hét 'anchorWeek' típusú, utána hetente váltakozik.", "anchor": "2026-12-07", "anchorWeek": "B", "slots": ["16:00–16:40", "16:40–17:20", "17:25–18:05", "18:05–18:45", "18:50–19:30", "19:30–20:10"], "weeks": {"A": {"2": ["Biológia", "Biológia", "Kémia", "Kémia", "Földrajz", "Földrajz"], "3": ["Fizika", "Fizika", "Digitális kultúra", "Digitális kultúra", "Történelem", "Történelem"], "5": ["Angol nyelv", "Angol nyelv", "Angol nyelv", "Angol nyelv", "Angol nyelv", "Angol nyelv"]}, "B": {"2": ["Magyar nyelv és irodalom", "Magyar nyelv és irodalom", "Magyar nyelv és irodalom", "Magyar nyelv és irodalom", "Magyar nyelv és irodalom", "Magyar nyelv és irodalom"], "3": ["Történelem", "Történelem", "Osztályközösség-építés", "Osztályközösség-építés", "", ""], "5": ["Matematika", "Matematika", "Matematika", "Matematika", "Matematika", "Matematika"]}}}</script>
+<script src="assets/home.js"></script>
+</body>
+</html>

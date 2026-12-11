@@ -1,0 +1,254 @@
+{
+ "id": "matek-feladatsor",
+ "subject": "matek",
+ "date": "2026-12-07",
+ "title": "Matematika feladatsor: halmazok, kombinatorika, törtek",
+ "lead": "A feladatsor négy témát gyakoroltat: <strong>halmazok</strong>, <strong>intervallumok</strong> (számegyenes), <strong>kombinatorika</strong> (hányféleképpen?) és <strong>törtek</strong>. Előbb itt átnézzük a szabályokat, aztán feladatonként segítek.",
+ "deadline": {
+  "date": "2027-01-08",
+  "text": "Kézzel írt megoldást kell eljuttatni az iskolába, vagy lefotózva elküldeni a tanárnak. A határidőt a fizika bejegyzés írta („az alábbi feladatsorok”), és a matematika bejegyzés erre utal vissza. Ha bizonytalan vagy, kérdezd meg a tanárt.",
+  "short": "kézzel írva (a fizikával együtt)"
+ },
+ "sections": [
+  {
+   "h": "Halmazok",
+   "html": "<p>A <strong>halmaz</strong> dolgok (elemek) csoportja, kapcsos zárójelbe írjuk: A = {2; 4; 6}.</p><ul><li><strong>A ∩ B (metszet)</strong> – ami <em>mindkettőben</em> benne van.</li><li><strong>A ∪ B (unió)</strong> – ami <em>legalább az egyikben</em> benne van (mindent összeszedünk, de mindent csak egyszer).</li><li><strong>A \\ B (különbség)</strong> – ami A-ban benne van, de B-ben <em>nincs</em>.</li></ul><p>Jelek: <strong>ℕ</strong> = természetes számok (0, 1, 2, 3…), <strong>ℤ</strong> = egész számok (…, −2, −1, 0, 1, 2…). Példa: {x ∈ ℕ | x &lt; 5} = {0; 1; 2; 3; 4}.</p><p><strong>Szöveges feladatnál</strong> rajzolj két egymásba lógó kört (Venn-diagram). Ha összeadod a két csoportot, a közös részt kétszer számoltad – ezt vond le.</p>"
+  },
+  {
+   "h": "Intervallumok",
+   "html": "<p>Az intervallum egy szakasz a számegyenesen.</p><ul><li><strong>[</strong> vagy <strong>]</strong> befelé fordítva = a végpont <strong>benne van</strong> (teli pont): [2; 5] = 2-től 5-ig, a 2 és az 5 is.</li><li>Kifelé fordított zárójel = a végpont <strong>nincs benne</strong> (üres karika): ]2; 5[ = 2 és 5 között, de a 2 és 5 nem.</li></ul><p>Tipp: rajzold fel mindkét szakaszt egymás fölé, más színnel, és nézd meg, hol fedik egymást.</p>"
+  },
+  {
+   "h": "Kombinatorika – hányféleképpen?",
+   "html": "<ul><li><strong>Helyek szorzása:</strong> ha több helyre választunk, minden helyre megszámoljuk a lehetőségeket, és <strong>összeszorozzuk</strong>. Pl. 3 ing és 2 nadrág: 3 · 2 = 6 öltözet.</li><li>Ha van megkötés (pl. páratlan szám), <strong>azzal a hellyel kezdd</strong>.</li><li><strong>Sorba rendezés:</strong> n különböző dolog sorrendje: n! („n faktoriális”) = n · (n−1) · … · 1. Pl. 3! = 3·2·1 = 6.</li><li>Ha néhány dolognak egymás mellett kell lennie: vedd őket <strong>egy csomagnak</strong>, és szorozd a csomagon belüli sorrendekkel.</li><li><strong>Kiválasztás (kombináció):</strong> ha a sorrend nem számít (pl. csapat), „n alatt a k”: C(n; k) = n·(n−1)·…(k db tényező) / k!. Pl. 5 emberből 2: (5·4)/(2·1) = 10.</li></ul>"
+  },
+  {
+   "h": "Törtek",
+   "html": "<ul><li><strong>Műveleti sorrend:</strong> zárójel → szorzás, osztás → összeadás, kivonás.</li><li><strong>Összeadás:</strong> közös nevező kell. <sup>1</sup>⁄<sub>3</sub> + <sup>1</sup>⁄<sub>6</sub> = <sup>2</sup>⁄<sub>6</sub> + <sup>1</sup>⁄<sub>6</sub> = <sup>3</sup>⁄<sub>6</sub> = <sup>1</sup>⁄<sub>2</sub>.</li><li><strong>Szorzás:</strong> számláló · számláló, nevező · nevező. <sup>2</sup>⁄<sub>3</sub> · <sup>3</sup>⁄<sub>4</sub> = <sup>6</sup>⁄<sub>12</sub> = <sup>1</sup>⁄<sub>2</sub>.</li><li><strong>Osztás:</strong> a második törtet megfordítjuk, és szorzunk. <sup>1</sup>⁄<sub>2</sub> : <sup>3</sup>⁄<sub>4</sub> = <sup>1</sup>⁄<sub>2</sub> · <sup>4</sup>⁄<sub>3</sub> = <sup>4</sup>⁄<sub>6</sub> = <sup>2</sup>⁄<sub>3</sub>.</li><li><strong>„Valaminek a része”</strong> = szorzás: 600-nak az <sup>1</sup>⁄<sub>3</sub>-a = 600 · <sup>1</sup>⁄<sub>3</sub> = 200.</li></ul>"
+  }
+ ],
+ "terms": [
+  [
+   "Metszet (∩)",
+   "A közös elemek."
+  ],
+  [
+   "Unió (∪)",
+   "Az összes elem, ami legalább az egyikben benne van."
+  ],
+  [
+   "Különbség (\\)",
+   "Az első halmaz elemei, amik a másodikban nincsenek."
+  ],
+  [
+   "Faktoriális (n!)",
+   "1-től n-ig a számok szorzata."
+  ],
+  [
+   "Kombináció",
+   "Kiválasztás, ahol a sorrend nem számít."
+  ]
+ ],
+ "remember": [
+  "ℕ-ben a <strong>0 is</strong> benne van.",
+  "[ ] = végpont benne; ] [ = nincs benne.",
+  "Osztás törttel = szorzás a fordítottjával."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "A = {1; 2; 3}, B = {2; 3; 4}. Mi az A ∩ B?",
+   "options": [
+    "{1; 2; 3; 4}",
+    "{2; 3}",
+    "{1}",
+    "{4}"
+   ],
+   "answer": 1,
+   "explain": "Mindkettőben a 2 és a 3 van benne."
+  },
+  {
+   "type": "mc",
+   "q": "A = {1; 2; 3}, B = {2; 3; 4}. Mi az A ∪ B?",
+   "options": [
+    "{1; 2; 3; 4}",
+    "{2; 3}",
+    "{1; 4}",
+    "{1; 2; 2; 3; 3; 4}"
+   ],
+   "answer": 0,
+   "explain": "Minden elem, de mindegyik csak egyszer."
+  },
+  {
+   "type": "mc",
+   "q": "A = {1; 2; 3}, B = {2; 3; 4}. Mi az A \\ B?",
+   "options": [
+    "{4}",
+    "{1}",
+    "{2; 3}",
+    "üres"
+   ],
+   "answer": 1,
+   "explain": "A-ból elvesszük, ami B-ben is benne van: marad az 1."
+  },
+  {
+   "type": "tf",
+   "q": "A 0 természetes szám.",
+   "answer": true,
+   "explain": "A középiskolában a 0-t is a természetes számokhoz soroljuk."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent a ]2; 5] intervallum?",
+   "options": [
+    "2 és 5 is benne van",
+    "a 2 nincs benne, az 5 benne van",
+    "a 2 benne van, az 5 nincs",
+    "egyik sincs benne"
+   ],
+   "answer": 1,
+   "explain": "Kifelé fordított zárójel a 2-nél: nincs benne; befelé fordított az 5-nél: benne van."
+  },
+  {
+   "type": "fill",
+   "q": "Mennyi 4! (4 faktoriális)?",
+   "answers": [
+    "24"
+   ],
+   "explain": "4 · 3 · 2 · 1 = 24."
+  },
+  {
+   "type": "mc",
+   "q": "3 inged és 4 nadrágod van. Hányféleképpen öltözhetsz fel (1 ing + 1 nadrág)?",
+   "options": [
+    "7",
+    "12",
+    "3",
+    "24"
+   ],
+   "answer": 1,
+   "explain": "Szorzás: 3 · 4 = 12."
+  },
+  {
+   "type": "mc",
+   "q": "5 emberből 2-t választunk egy bizottságba (a sorrend nem számít). Hányféleképpen?",
+   "options": [
+    "10",
+    "20",
+    "25",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "(5 · 4) / (2 · 1) = 10."
+  },
+  {
+   "type": "fill",
+   "q": "Mennyi: 1/2 + 1/4 ? (törtként, pl. 3/5)",
+   "answers": [
+    "3/4"
+   ],
+   "explain": "1/2 = 2/4, így 2/4 + 1/4 = 3/4."
+  },
+  {
+   "type": "mc",
+   "q": "Mennyi: 2/3 · 3/4 ?",
+   "options": [
+    "5/7",
+    "1/2",
+    "6/7",
+    "8/9"
+   ],
+   "answer": 1,
+   "explain": "6/12, egyszerűsítve 1/2."
+  },
+  {
+   "type": "mc",
+   "q": "Mennyi: 1/2 : 1/4 ?",
+   "options": [
+    "1/8",
+    "2",
+    "1/2",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "1/2 · 4/1 = 4/2 = 2."
+  },
+  {
+   "type": "tf",
+   "q": "Egy összetett műveletben előbb az összeadást végezzük el, utána a szorzást.",
+   "answer": false,
+   "explain": "Fordítva: zárójel, szorzás/osztás, aztán összeadás/kivonás."
+  },
+  {
+   "type": "mc",
+   "q": "Egy 20 fős csoportban 12-en isznak kávét, 10-en teát, mindenki iszik valamit. Hányan isznak mindkettőt?",
+   "options": [
+    "2",
+    "22",
+    "8",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "12 + 10 = 22, ez 2-vel több, mint 20 – ennyit számoltunk kétszer."
+  }
+ ],
+ "homework": {
+  "intro": "Mindegyik feladatnál: <strong>mit kérdeznek</strong>, <strong>hogyan kezdj hozzá</strong>, és – ha elakadtál – a <strong>megoldás menete</strong> lenyitható. Először próbáld meg egyedül! A füzetbe a számolást is írd le, ne csak az eredményt.",
+  "tasks": [
+   {
+    "n": "1. Halmazműveletek",
+    "ask": "Három halmaz van megadva, és fel kell sorolni a) A ∩ B, b) B \\ C, c) (A ∪ C) ∩ B elemeit.",
+    "how": "Először írd fel <strong>mindhárom halmazt felsorolással</strong>. A: 10-nél kisebb páros természetes számok (a 0 is!). C: egész számok, −2-nél nagyobb (−2 nincs benne), de 5 legfeljebb (5 benne van).",
+    "hints": [
+     "A c) résznél először a zárójel: A ∪ C, csak utána metszed B-vel."
+    ],
+    "steps": "A = {0; 2; 4; 6; 8}, C = {−1; 0; 1; 2; 3; 4; 5}.<br>a) közös elemek A és B között: {2; 4; 6; 8}<br>b) B-ből elhagyjuk, ami C-ben is van: {6; 8; 12}<br>c) A ∪ C = {−1; 0; 1; 2; 3; 4; 5; 6; 8}; ennek közös része B-vel: {1; 2; 3; 4; 6; 8}"
+   },
+   {
+    "n": "2. Szöveges halmazfeladat",
+    "ask": "32 fő, mindenki tanul angolt vagy németet; 24 angol, 15 német. a) Hányan tanulják mindkettőt? b) Hányan csak angolt?",
+    "how": "Rajzolj két egymásba lógó kört. 24 + 15 több, mint 32 – a többlet a közös rész.",
+    "steps": "a) 24 + 15 = 39; 39 − 32 = 7 fő tanul mindkettőt.<br>b) csak angol: 24 − 7 = 17 fő.<br>Ellenőrzés: csak német 15 − 7 = 8; 17 + 8 + 7 = 32 ✓"
+   },
+   {
+    "n": "3. Intervallumok",
+    "ask": "I = [−3; 4[ és J = ]1; 6]. Számegyenesen ábrázolni, majd I ∪ J, I ∩ J, I \\ J, J \\ I.",
+    "how": "Rajzolj számegyenest −4-től 7-ig. Teli pont: benne van; üres karika: nincs benne. Rajzold fel a két szakaszt két színnel, egymás fölé.",
+    "hints": [
+     "Figyeld a végpontokat: −3 benne van, 4 nincs (I); 1 nincs, 6 benne van (J)."
+    ],
+    "steps": "a) I ∪ J = [−3; 6]<br>b) I ∩ J = ]1; 4[<br>c) I \\ J = [−3; 1] (az 1 benne marad, mert J-ben nincs)<br>d) J \\ I = [4; 6] (a 4 benne van, mert I-ben nincs)"
+   },
+   {
+    "n": "4. Számalkotás",
+    "ask": "Háromjegyű <strong>páratlan</strong> számok az 1, 2, 4, 5, 8 jegyekből: a) ismétlődhet, b) nem ismétlődhet.",
+    "how": "Rajzolj három kis négyzetet (százas, tízes, egyes). A páratlanság miatt az <strong>utolsó</strong> jegy csak 1 vagy 5 lehet – ezzel kezdd.",
+    "steps": "a) utolsó: 2 lehetőség; első és középső: 5–5 → 5 · 5 · 2 = 50<br>b) utolsó: 2; első: a maradék 4; középső: a maradék 3 → 4 · 3 · 2 = 24"
+   },
+   {
+    "n": "5. Sorba rendezés",
+    "ask": "5 matek- és 3 fizikakönyv (mind különböző) a polcon: a) bárhogy, b) a fizikakönyvek egymás mellett.",
+    "how": "a) 8 könyv sorrendje: 8!. b) A 3 fizikakönyvet kösd össze egy „csomaggá”.",
+    "steps": "a) 8! = 40 320<br>b) 5 matek + 1 csomag = 6 dolog: 6! = 720; a csomagon belül 3! = 6 sorrend → 720 · 6 = 4 320"
+   },
+   {
+    "n": "6. Kiválasztás",
+    "ask": "12 főből 5 fős kezdőcsapat: a) hányféleképpen, b) ha a kapitány biztosan benne van.",
+    "how": "A csapatnál a sorrend nem számít → kombináció.",
+    "steps": "a) C(12; 5) = (12·11·10·9·8) / (5·4·3·2·1) = 95 040 / 120 = 792<br>b) a kapitány fix, 11 emberből kell 4: (11·10·9·8) / (4·3·2·1) = 7 920 / 24 = 330"
+   },
+   {
+    "n": "7. Törtek",
+    "ask": "Számold ki és egyszerűsítsd: <sup>3</sup>⁄<sub>4</sub> − <sup>5</sup>⁄<sub>6</sub> · (<sup>2</sup>⁄<sub>5</sub> + <sup>1</sup>⁄<sub>2</sub>) + <sup>7</sup>⁄<sub>8</sub> : <sup>7</sup>⁄<sub>4</sub>",
+    "how": "Műveleti sorrend! 1. zárójel, 2. szorzás és osztás, 3. kivonás, összeadás balról jobbra.",
+    "steps": "Zárójel: <sup>2</sup>⁄<sub>5</sub> + <sup>1</sup>⁄<sub>2</sub> = <sup>4</sup>⁄<sub>10</sub> + <sup>5</sup>⁄<sub>10</sub> = <sup>9</sup>⁄<sub>10</sub><br>Szorzás: <sup>5</sup>⁄<sub>6</sub> · <sup>9</sup>⁄<sub>10</sub> = <sup>45</sup>⁄<sub>60</sub> = <sup>3</sup>⁄<sub>4</sub><br>Osztás: <sup>7</sup>⁄<sub>8</sub> : <sup>7</sup>⁄<sub>4</sub> = <sup>7</sup>⁄<sub>8</sub> · <sup>4</sup>⁄<sub>7</sub> = <sup>28</sup>⁄<sub>56</sub> = <sup>1</sup>⁄<sub>2</sub><br>Végül: <sup>3</sup>⁄<sub>4</sub> − <sup>3</sup>⁄<sub>4</sub> + <sup>1</sup>⁄<sub>2</sub> = <sup>1</sup>⁄<sub>2</sub>"
+   },
+   {
+    "n": "8. Szöveges feladat törtekkel",
+    "ask": "A zsebpénz 1/3-a könyvre ment, a <strong>maradék</strong> 2/5-e mozira, maradt 3600 Ft. Mennyi volt eredetileg?",
+    "how": "Jelöld x-szel az eredeti pénzt. Figyelj: a 2/5 a <strong>maradéknak</strong> a része, nem az egésznek!",
+    "steps": "Könyv után marad: 2/3 x<br>Mozi: 2/5 · 2/3 x = 4/15 x<br>Marad: 2/3 x − 4/15 x = 10/15 x − 4/15 x = 6/15 x = 2/5 x<br>2/5 x = 3600 → x = 3600 · 5/2 = 9000 Ft<br>Ellenőrzés: könyv 3000, marad 6000; mozi 2400; marad 3600 ✓"
+   }
+  ]
+ }
+}

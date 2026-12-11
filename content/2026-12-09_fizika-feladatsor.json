@@ -1,0 +1,259 @@
+{
+ "id": "fizika-feladatsor",
+ "subject": "fizika",
+ "date": "2026-12-09",
+ "title": "Fizika feladatsor: mozgások, erők, energia",
+ "lead": "A feladatsor három témát kér: <strong>mozgások</strong> (sebesség, gyorsulás, szabadesés), <strong>erők</strong> (Newton törvényei, súrlódás) és <strong>munka, energia</strong>. Itt egyszerűen elmagyarázom a képleteket, aztán feladatonként segítek.",
+ "deadline": {
+  "date": "2027-01-08",
+  "text": "KÉZZEL ÍROTT megoldást kell eljuttatni az iskolába, vagy lefotózva elküldeni a tanárnak.",
+  "short": "kézzel írva"
+ },
+ "sections": [
+  {
+   "h": "Mozgások",
+   "html": "<ul><li><strong>Egyenletes mozgás:</strong> a sebesség nem változik. Egyenlő idők alatt egyenlő utat tesz meg. <strong>s = v · t</strong> (út = sebesség · idő).</li><li><strong>Gyorsulás (a):</strong> mennyivel nő a sebesség 1 másodperc alatt. <strong>a = (v − v₀) / t</strong>. Mértékegysége m/s².</li><li><strong>Egyenletesen gyorsuló mozgás útja:</strong> s = (v₀ + v) / 2 · t (átlagsebesség · idő).</li><li><strong>Szabadesés:</strong> a test álló helyzetből esik, a gyorsulása g ≈ 10 m/s². Vagyis <strong>minden másodpercben 10 m/s-mal gyorsabb</strong>. Képletek: h = g/2 · t², v = g · t.</li><li><strong>Átváltás:</strong> km/h → m/s: <strong>osztani 3,6-tal</strong>. Pl. 72 km/h = 20 m/s.</li></ul>"
+  },
+  {
+   "h": "Erők – Newton törvényei",
+   "html": "<ol><li><strong>Tehetetlenség törvénye:</strong> ha a testre ható erők kiegyenlítik egymást (eredőjük nulla), a test áll, vagy egyenletesen megy tovább egyenes vonalban. (Busz fékez – mi előre dőlünk.)</li><li><strong>F = m · a:</strong> az erő gyorsít. Ugyanakkora erő a <strong>kisebb tömegű</strong> testet jobban gyorsítja (üres bevásárlókocsi könnyebben gyorsul, mint a teli).</li><li><strong>Hatás–ellenhatás:</strong> ha te nyomod a falat, a fal is nyom téged.</li></ol><p><strong>Súrlódás:</strong> a mozgást akadályozó erő. Fs = μ · N, ahol vízszintes talajon N = m · g (a test súlya). A húzóerőből levonjuk a súrlódást, és ami marad (eredő erő), az gyorsít: a = (F − Fs) / m.</p>"
+  },
+  {
+   "h": "Munka és energia",
+   "html": "<ul><li><strong>Munka:</strong> fizikai értelemben csak akkor végzünk munkát, ha az erő hatására a test <strong>elmozdul</strong>, és az erőnek van <strong>mozgás irányú</strong> része. W = F · s. (Ha csak tartod a táskát állva, fizikailag nincs munka.)</li><li><strong>Mozgási energia:</strong> E = ½ · m · v². A sebesség <strong>négyzetesen</strong> számít: kétszer gyorsabb → négyszer nagyobb energia.</li><li><strong>Helyzeti energia:</strong> E = m · g · h. Magasabban → több energia.</li><li><strong>Energiamegmaradás:</strong> eséskor a helyzeti energia mozgási energiává alakul: m·g·(esési magasság) = ½·m·v² → v = √(2 · g · esési magasság).</li></ul><p>Mértékegységek: erő – newton (N), energia és munka – joule (J), tömeg – kg, út – m, idő – s.</p>"
+  }
+ ],
+ "terms": [
+  [
+   "Sebesség (v)",
+   "Mennyi utat tesz meg a test egységnyi idő alatt (m/s, km/h)."
+  ],
+  [
+   "Gyorsulás (a)",
+   "A sebesség változása 1 s alatt (m/s²)."
+  ],
+  [
+   "Eredő erő",
+   "A testre ható összes erő együttes hatása."
+  ],
+  [
+   "Súrlódási tényező (μ)",
+   "Megmutatja, mennyire „fékez” a felület."
+  ],
+  [
+   "Joule (J)",
+   "A munka és az energia mértékegysége."
+  ]
+ ],
+ "remember": [
+  "km/h → m/s: <strong>÷ 3,6</strong>.",
+  "F = m · a; Fs = μ · m · g.",
+  "E<sub>mozgási</sub> = ½ m v²; E<sub>helyzeti</sub> = m g h."
+ ],
+ "quiz": [
+  {
+   "type": "fill",
+   "q": "Hány m/s a 36 km/h? (szám)",
+   "answers": [
+    "10"
+   ],
+   "explain": "36 : 3,6 = 10 m/s."
+  },
+  {
+   "type": "mc",
+   "q": "Egy autó 10 m/s-ról 4 s alatt 18 m/s-ra gyorsul. Mekkora a gyorsulása?",
+   "options": [
+    "2 m/s²",
+    "8 m/s²",
+    "4,5 m/s²",
+    "28 m/s²"
+   ],
+   "answer": 0,
+   "explain": "(18 − 10) / 4 = 2 m/s²."
+  },
+  {
+   "type": "tf",
+   "q": "Egyenletes mozgásnál a gyorsulás nulla.",
+   "answer": true,
+   "explain": "A sebesség nem változik, tehát nincs gyorsulás."
+  },
+  {
+   "type": "mc",
+   "q": "Szabadon eső test sebessége 3 s után (g = 10 m/s²):",
+   "options": [
+    "10 m/s",
+    "30 m/s",
+    "45 m/s",
+    "3 m/s"
+   ],
+   "answer": 1,
+   "explain": "v = g · t = 10 · 3 = 30 m/s."
+  },
+  {
+   "type": "mc",
+   "q": "Mit mond Newton I. törvénye, ha az eredő erő nulla?",
+   "options": [
+    "a test azonnal megáll",
+    "a test egyenletesen halad tovább (vagy áll)",
+    "a test gyorsul",
+    "a test lefelé esik"
+   ],
+   "answer": 1,
+   "explain": "Tehetetlenség: a mozgásállapot nem változik."
+  },
+  {
+   "type": "mc",
+   "q": "Mekkora erő kell, hogy egy 2 kg-os testet 3 m/s² gyorsulásra bírjunk (súrlódás nélkül)?",
+   "options": [
+    "1,5 N",
+    "5 N",
+    "6 N",
+    "0,6 N"
+   ],
+   "answer": 2,
+   "explain": "F = m · a = 2 · 3 = 6 N."
+  },
+  {
+   "type": "mc",
+   "q": "10 kg-os láda vízszintes talajon, μ = 0,2, g = 10 m/s². Mekkora a súrlódási erő?",
+   "options": [
+    "2 N",
+    "20 N",
+    "50 N",
+    "100 N"
+   ],
+   "answer": 1,
+   "explain": "Fs = μ · m · g = 0,2 · 10 · 10 = 20 N."
+  },
+  {
+   "type": "tf",
+   "q": "Ha egy nehéz táskát mozdulatlanul tartunk, fizikai értelemben munkát végzünk.",
+   "answer": false,
+   "explain": "Nincs elmozdulás, tehát fizikai munka sincs (bár elfáradunk)."
+  },
+  {
+   "type": "mc",
+   "q": "Ha egy test sebessége kétszeresére nő (a tömeg nem változik), a mozgási energiája…",
+   "options": [
+    "kétszeres lesz",
+    "négyszeres lesz",
+    "felére csökken",
+    "nem változik"
+   ],
+   "answer": 1,
+   "explain": "A sebesség négyzetesen számít: 2² = 4."
+  },
+  {
+   "type": "fill",
+   "q": "Mekkora egy 1 kg-os test helyzeti energiája 5 m magasan? (g = 10, joule-ban, csak a szám)",
+   "answers": [
+    "50",
+    "50 J"
+   ],
+   "explain": "E = m · g · h = 1 · 10 · 5 = 50 J."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a mennyiséget a mértékegységével!",
+   "pairs": [
+    [
+     "erő",
+     "newton (N)"
+    ],
+    [
+     "energia",
+     "joule (J)"
+    ],
+    [
+     "gyorsulás",
+     "m/s²"
+    ],
+    [
+     "sebesség",
+     "m/s"
+    ]
+   ],
+   "explain": "Ezeket a mértékegységeket a feladatokban is ki kell írni."
+  },
+  {
+   "type": "mc",
+   "q": "Mennyi idő alatt esik le egy kő 20 m magasról? (g = 10 m/s²)",
+   "options": [
+    "1 s",
+    "2 s",
+    "4 s",
+    "10 s"
+   ],
+   "answer": 1,
+   "explain": "h = 5 · t² → 20 = 5 · t² → t² = 4 → t = 2 s."
+  }
+ ],
+ "homework": {
+  "intro": "A feladatsorban 6 feleletválasztós (1, 2, 5, 6, 8, 9) és 4 számolós (3, 4, 7, 10) feladat van. A számolósaknál a tanár a <strong>megoldás menetét</strong> is kéri: írd le az adatokat, a képletet, a behelyettesítést és az eredményt mértékegységgel.",
+  "tasks": [
+   {
+    "n": "1. Egyenletes mozgás",
+    "ask": "Melyik állítás igaz az egyenes vonalú egyenletes mozgásra?",
+    "how": "Egyenletes = a sebesség állandó. Melyik válasz mondja ezt?",
+    "hints": [
+     "Ami gyorsulásról vagy növekvő sebességről szól, az kiesik."
+    ],
+    "steps": "B – egyenlő időközök alatt egyenlő utakat tesz meg."
+   },
+   {
+    "n": "2. Szabadesés",
+    "ask": "Hogyan változik a szabadon eső test sebessége?",
+    "how": "g ≈ 10 m/s²: minden másodpercben ennyivel nő a <strong>sebesség</strong>. Figyelj a mértékegységre: m/s vagy m?",
+    "steps": "A – másodpercenként kb. 10 m/s-mal nő. (A D-ben m szerepel, az út, nem sebesség.)"
+   },
+   {
+    "n": "3. Gyorsuló autó",
+    "ask": "54 km/h-ról 5 s alatt 90 km/h-ra gyorsul. Gyorsulás? Megtett út?",
+    "how": "1. Váltsd át m/s-ra (÷ 3,6). 2. a = (v − v₀)/t. 3. s = (v₀ + v)/2 · t.",
+    "steps": "Adatok: v₀ = 54 km/h = 15 m/s; v = 90 km/h = 25 m/s; t = 5 s.<br>a = (25 − 15) / 5 = 2 m/s²<br>s = (15 + 25) / 2 · 5 = 20 · 5 = 100 m"
+   },
+   {
+    "n": "4. Leejtett kő",
+    "ask": "80 m magasról esik. Mennyi idő alatt ér le, mekkora sebességgel?",
+    "how": "h = g/2 · t² → ebből t. Aztán v = g · t.",
+    "steps": "80 = 5 · t² → t² = 16 → t = 4 s<br>v = 10 · 4 = 40 m/s"
+   },
+   {
+    "n": "5. Nulla eredő erő",
+    "ask": "Mi történik a mozgó testtel, ha az eredő erő nulla lesz?",
+    "how": "Newton I. törvénye (tehetetlenség).",
+    "steps": "C – egyenes vonalú egyenletes mozgással halad tovább."
+   },
+   {
+    "n": "6. Két test, ugyanakkora erő",
+    "ask": "Melyik gyorsul jobban?",
+    "how": "a = F / m. Ha F ugyanaz, kisebb m → nagyobb a.",
+    "steps": "B – a kisebb tömegű testé."
+   },
+   {
+    "n": "7. Láda súrlódással",
+    "ask": "25 kg, húzóerő 120 N, μ = 0,3. Súrlódási erő? Gyorsulás?",
+    "how": "1. N = m · g. 2. Fs = μ · N. 3. Eredő: F − Fs. 4. a = eredő / m.",
+    "steps": "N = 25 · 10 = 250 N<br>Fs = 0,3 · 250 = 75 N<br>Eredő erő: 120 − 75 = 45 N<br>a = 45 / 25 = 1,8 m/s²"
+   },
+   {
+    "n": "8. Mechanikai munka",
+    "ask": "Mikor végez egy erő fizikai munkát?",
+    "how": "Két feltétel: elmozdulás, és az erőnek legyen a mozgás irányába eső része.",
+    "steps": "C – ha az erő hatására a test elmozdul, és az erőnek van elmozdulás irányú összetevője."
+   },
+   {
+    "n": "9. Mozgási energia",
+    "ask": "Tömeg felére, sebesség kétszeresére. Mi lesz az energiával?",
+    "how": "E = ½ m v². Tömeg: ×½. Sebesség négyzete: ×4. Szorozd össze a kettőt.",
+    "steps": "½ · 4 = 2 → B – a kétszeresére nő."
+   },
+   {
+    "n": "10. Eső labda",
+    "ask": "2 kg, 20 m magasról. Helyzeti energia az elején? Sebesség 5 m magasan?",
+    "how": "1. E = m · g · h. 2. 5 m-en már 15 m-t esett; energiamegmaradás: v = √(2 · g · 15).",
+    "steps": "E = 2 · 10 · 20 = 400 J<br>esési magasság: 20 − 5 = 15 m<br>v = √(2 · 10 · 15) = √300 ≈ 17,3 m/s"
+   }
+  ]
+ }
+}

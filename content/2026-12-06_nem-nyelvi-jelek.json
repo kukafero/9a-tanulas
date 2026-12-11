@@ -1,0 +1,167 @@
+{
+ "id": "nem-nyelvi-jelek",
+ "subject": "magyar",
+ "date": "2026-12-06",
+ "title": "A kommunikáció nem nyelvi jelei",
+ "lead": "Nem csak szavakkal beszélünk. Az arcunk, a kezünk, a testtartásunk, a hangunk és még a ruhánk is üzen. Ez az érettségi szóbeli egyik nyelvtan tétele.",
+ "sections": [
+  {
+   "h": "„Nem lehet nem kommunikálni”",
+   "html": "<p>Akkor is üzenünk, ha nem akarunk: az arcunk, a tartásunk elárulja, hogy fáradtak, vidámak vagy idegesek vagyunk. A nem nyelvi jelek:</p><ul><li>megmutatják a beszélő <strong>érzéseit</strong> és a hallgatóhoz való viszonyát,</li><li><strong>nyomatékosítják</strong> a szöveget. Ha a szó és a jel nem illik össze (pl. mosolyogva szidunk valakit), az <strong>zavart</strong>, kétértelműséget okoz,</li><li><strong>kultúránként eltérnek</strong>: pl. van, ahol a fejrázás jelenti az igent; Japánban a meghajlás tisztelet.</li></ul>"
+  },
+  {
+   "h": "A nem nyelvi jelek fajtái",
+   "html": "<ol><li><strong>A beszéd zenei eszközei:</strong> hangsúly, hanglejtés, hangerő, tempó, szünet. Pl. halk hang = titok; lassú beszéd = fáradtság; gúnyos hangsúly megfordítja a jelentést.</li><li><strong>Mimika (arcjáték):</strong> szem, szemöldök, száj, orr. A tekintettel kapcsolatot teremtünk és tartunk. 4 alapérzelem minden embernél egyforma: <strong>öröm</strong> (mosoly), <strong>bánat</strong> (lebiggyedő száj), <strong>meglepetés</strong> (tágra nyílt szem), <strong>undor</strong> (orrráncolás).</li><li><strong>Gesztusok (kézmozdulatok):</strong> feltartott hüvelykujj = rendben; karba tett kéz = védekezés, bizalmatlanság; széttárt karok = „nem tehetek többet”; összetett kéz = kérés; feltartott mutatóujj = figyelmeztetés; kéztördelés = szorongás.</li><li><strong>Testtartás:</strong> kihúzott hát, sok helyet elfoglaló testtartás = magabiztosság; görnyedt, összehúzódó tartás = szorongás, önbizalomhiány.</li><li><strong>Térközszabályozás:</strong> a távolság a beszélgetőtárstól. Mindenkinek van személyes tere (kb. 30 cm), ide csak az léphet, akit beengedünk.</li><li><strong>Külső megjelenés és emblémák:</strong> ruha, haj, ápoltság; jelentéssel bíró tárgyak, pl. jegygyűrű, jelvény, tetoválás, felirat a pólón.</li></ol>"
+  }
+ ],
+ "terms": [
+  [
+   "Mimika",
+   "Arcjáték."
+  ],
+  [
+   "Gesztus",
+   "Kéz- és karmozdulat."
+  ],
+  [
+   "Térközszabályozás",
+   "A beszélgetők közti távolság megválasztása."
+  ],
+  [
+   "Embléma",
+   "Jelentést hordozó tárgy (pl. jegygyűrű)."
+  ],
+  [
+   "Zenei eszközök",
+   "Hangsúly, hanglejtés, hangerő, tempó, szünet."
+  ]
+ ],
+ "remember": [
+  "6 fajta: zenei eszközök, mimika, gesztus, testtartás, térköz, külső megjelenés.",
+  "4 egyetemes alapérzelem: öröm, bánat, meglepetés, undor."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Mi a mimika?",
+   "options": [
+    "kézmozdulat",
+    "arcjáték",
+    "testtartás",
+    "ruha"
+   ],
+   "answer": 1,
+   "explain": "Mimika = arcjáték."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent általában a karba tett kéz?",
+   "options": [
+    "öröm",
+    "védekezés, bizalmatlanság",
+    "ölelés",
+    "kérés"
+   ],
+   "answer": 1,
+   "explain": "Elzárkózást, védekezést mutat."
+  },
+  {
+   "type": "tf",
+   "q": "A nem nyelvi jelek minden kultúrában ugyanazt jelentik.",
+   "answer": false,
+   "explain": "Kultúránként eltérhetnek (pl. meghajlás, fejrázás)."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a jelet a jelentésével!",
+   "pairs": [
+    [
+     "feltartott hüvelykujj",
+     "rendben, siker"
+    ],
+    [
+     "összetett kéz",
+     "kérés"
+    ],
+    [
+     "kéztördelés",
+     "szorongás"
+    ],
+    [
+     "széttárt karok",
+     "nem tehetek többet"
+    ]
+   ],
+   "explain": "Ezek gyakori gesztusok."
+  },
+  {
+   "type": "fill",
+   "q": "Kb. hány centiméter a személyes tér? (szám)",
+   "answers": [
+    "30",
+    "30 cm"
+   ],
+   "explain": "Kb. 30 cm."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik a beszéd zenei eszköze?",
+   "options": [
+    "jegygyűrű",
+    "hanglejtés",
+    "karba tett kéz",
+    "szemkontaktus"
+   ],
+   "answer": 1,
+   "explain": "Hangsúly, hanglejtés, hangerő, tempó, szünet."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik NEM a 4 egyetemes alapérzelem egyike?",
+   "options": [
+    "öröm",
+    "undor",
+    "unalom",
+    "meglepetés"
+   ],
+   "answer": 2,
+   "explain": "A négy: öröm, bánat, meglepetés, undor."
+  },
+  {
+   "type": "tf",
+   "q": "Ha mosolyogva szidunk le valakit, az zavart okozhat a kommunikációban.",
+   "answer": true,
+   "explain": "A szó és a jel ellentmond egymásnak."
+  },
+  {
+   "type": "mc",
+   "q": "Mi az embléma?",
+   "options": [
+    "jelentést hordozó tárgy, pl. jegygyűrű",
+    "egy arckifejezés",
+    "a hangerő",
+    "egy betű"
+   ],
+   "answer": 0,
+   "explain": "Pl. jegygyűrű, jelvény, felirat a pólón."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelez a görnyedt, összehúzódó testtartás?",
+   "options": [
+    "magabiztosság",
+    "önbizalomhiány, szorongás",
+    "harag",
+    "öröm"
+   ],
+   "answer": 1,
+   "explain": "Aki kicsire húzza össze magát, az bizonytalan."
+  },
+  {
+   "type": "tf",
+   "q": "Akkor is kommunikálunk, ha nem szólalunk meg.",
+   "answer": true,
+   "explain": "„Nem lehet nem kommunikálni.”"
+  }
+ ]
+}

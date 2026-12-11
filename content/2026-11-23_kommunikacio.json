@@ -1,0 +1,165 @@
+{
+ "id": "kommunikacio",
+ "subject": "magyar",
+ "date": "2026-11-23",
+ "title": "A kommunikációs folyamat tényezői és funkciói",
+ "lead": "Kommunikáció = <strong>információcsere</strong>. Amikor valaki valamit közöl valakivel – beszédben, írásban, egy mozdulattal –, kommunikál. Itt megtanulod, milyen részei vannak, és mire használjuk.",
+ "sections": [
+  {
+   "h": "A kommunikáció tényezői (részei)",
+   "html": "<p>Képzeld el, hogy SMS-t küldesz a szomszédnak: „Ma este jövök a fúróért.”</p><div class='tbl'><table><tr><th>Tényező</th><th>Mit jelent?</th><th>A példában</th></tr><tr><td><strong>Feladó</strong></td><td>aki küldi az üzenetet</td><td>te</td></tr><tr><td><strong>Címzett</strong></td><td>aki kapja</td><td>a szomszéd</td></tr><tr><td><strong>Üzenet</strong></td><td>amit közölni akarsz</td><td>„jövök a fúróért”</td></tr><tr><td><strong>Kód</strong></td><td>a jelrendszer, amit mindketten ismertek</td><td>a magyar nyelv, írásban</td></tr><tr><td><strong>Csatorna</strong></td><td>amin át az üzenet eljut</td><td>a telefon (látható jel)</td></tr><tr><td><strong>Beszédhelyzet</strong></td><td>hol, mikor, milyen körülmények közt</td><td>hétköznap este</td></tr><tr><td><strong>Közös valóság / előismeret</strong></td><td>amit mindketten tudtok</td><td>mindketten tudjátok, melyik fúróról van szó</td></tr><tr><td><strong>Zaj</strong></td><td>ami zavarja az üzenetet</td><td>elírás, lemerült telefon</td></tr></table></div><p>Ha a címzett válaszol, <strong>szerepet cserélnek</strong>: ő lesz a feladó. A csatorna lehet hallható (telefon), látható (levél), érezhető (érintés), vagy több egyszerre (beszélgetés szemtől szemben).</p>"
+  },
+  {
+   "h": "A kommunikáció funkciói (céljai)",
+   "html": "<ul><li><strong>Tájékoztató:</strong> közlök egy tényt. „Holnap 8-kor kezdünk.” (kijelentő mondat)</li><li><strong>Kifejező (érzelemkifejező):</strong> az érzéseimet mondom el. „De jó, hogy itt vagy!” (felkiáltó, óhajtó mondat)</li><li><strong>Felhívó:</strong> cselekvésre késztetek. „Csukd be az ajtót!” (felszólító mondat)</li><li><strong>Kapcsolatteremtő:</strong> „Jó napot kívánok!”</li><li><strong>Kapcsolatfenntartó:</strong> „Ugye, érted?”, „Hallasz?”</li><li><strong>Kapcsolatzáró:</strong> „Viszontlátásra!”</li><li><strong>Esztétikai (gyönyörködtető):</strong> szép a szöveg, pl. egy vers.</li><li><strong>Értelmező (metanyelvi):</strong> a nyelvről beszélünk a nyelvvel. „Mit jelent ez a szó?”</li></ul><p>A funkciók általában <strong>együtt</strong> vannak jelen, de mindig az egyik a legfontosabb.</p>"
+  }
+ ],
+ "terms": [
+  [
+   "Feladó",
+   "Aki az üzenetet küldi."
+  ],
+  [
+   "Címzett",
+   "Aki az üzenetet kapja és értelmezi."
+  ],
+  [
+   "Kód",
+   "Közös jelrendszer (pl. a nyelv)."
+  ],
+  [
+   "Csatorna",
+   "Az út, amin az üzenet eljut (hang, írás, érintés)."
+  ],
+  [
+   "Zaj",
+   "Minden, ami zavarja vagy torzítja az üzenetet."
+  ],
+  [
+   "Metanyelvi funkció",
+   "Amikor a nyelvről beszélünk."
+  ]
+ ],
+ "remember": [
+  "Kommunikáció = információcsere legalább két résztvevő között.",
+  "Sikeres csak akkor, ha a kódot mindketten ismerik."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Ki a feladó?",
+   "options": [
+    "aki kapja az üzenetet",
+    "aki küldi az üzenetet",
+    "a postás",
+    "a zaj"
+   ],
+   "answer": 1,
+   "explain": "A feladó küldi, a címzett kapja."
+  },
+  {
+   "type": "mc",
+   "q": "Telefonbeszélgetésnél milyen a csatorna?",
+   "options": [
+    "látható",
+    "hallható",
+    "érezhető",
+    "nincs csatorna"
+   ],
+   "answer": 1,
+   "explain": "Hangot hallunk."
+  },
+  {
+   "type": "fill",
+   "q": "Mi a neve annak, ami zavarja a kommunikációt? (egy szó)",
+   "answers": [
+    "zaj",
+    "zavar"
+   ],
+   "explain": "Zaj, más néven kommunikációs zavar."
+  },
+  {
+   "type": "match",
+   "q": "Melyik mondat melyik funkció?",
+   "pairs": [
+    [
+     "„Csukd be az ablakot!”",
+     "felhívó"
+    ],
+    [
+     "„Holnap esni fog.”",
+     "tájékoztató"
+    ],
+    [
+     "„Jaj, de boldog vagyok!”",
+     "kifejező"
+    ],
+    [
+     "„Mit jelent az, hogy metafora?”",
+     "értelmező (metanyelvi)"
+    ]
+   ],
+   "explain": "Felszólítás → felhívó; tény → tájékoztató; érzés → kifejező; a nyelvről szól → metanyelvi."
+  },
+  {
+   "type": "mc",
+   "q": "„Jó napot kívánok!” – melyik funkció?",
+   "options": [
+    "kapcsolatteremtő",
+    "kapcsolatzáró",
+    "esztétikai",
+    "tájékoztató"
+   ],
+   "answer": 0,
+   "explain": "Köszönéssel megnyitjuk a beszélgetést."
+  },
+  {
+   "type": "mc",
+   "q": "„Ugye, érted, amit mondok?” – melyik funkció?",
+   "options": [
+    "kapcsolatzáró",
+    "kapcsolatfenntartó",
+    "felhívó",
+    "esztétikai"
+   ],
+   "answer": 1,
+   "explain": "Ellenőrizzük, figyel-e a másik."
+  },
+  {
+   "type": "tf",
+   "q": "Ha a címzett válaszol, ő lesz a feladó.",
+   "answer": true,
+   "explain": "A résztvevők szerepet cserélnek."
+  },
+  {
+   "type": "tf",
+   "q": "A kommunikáció akkor is sikeres, ha a két fél nem ismeri ugyanazt a kódot (nyelvet).",
+   "answer": false,
+   "explain": "Közös kód nélkül nem értik meg egymást."
+  },
+  {
+   "type": "mc",
+   "q": "Mi a kód?",
+   "options": [
+    "a jelszó",
+    "az üzenetet kifejező jelek rendszere, pl. a nyelv",
+    "a telefonszám",
+    "a zaj"
+   ],
+   "answer": 1,
+   "explain": "A kód a közösen ismert jelrendszer."
+  },
+  {
+   "type": "mc",
+   "q": "Egy szép vers elsősorban melyik funkciót tölti be?",
+   "options": [
+    "esztétikai",
+    "felhívó",
+    "kapcsolatzáró",
+    "tájékoztató"
+   ],
+   "answer": 0,
+   "explain": "Gyönyörködtet – esztétikai funkció."
+  }
+ ]
+}

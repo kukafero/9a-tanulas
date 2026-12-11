@@ -1,0 +1,245 @@
+{
+ "id": "angol-application-form",
+ "subject": "angol",
+ "date": "2026-11-04",
+ "title": "Angol: űrlap kitöltése és bemutatkozás",
+ "lead": "Ez az óra arról szólt, hogyan töltünk ki egy angol nyelvű jelentkezési lapot (application form), hogyan írjuk a dátumot és a címet, és hogyan köszönünk, mutatkozunk be angolul.",
+ "sections": [
+  {
+   "h": "Az űrlap részei",
+   "html": "<div class='tbl'><table><tr><th>Angolul</th><th>Magyarul</th></tr><tr><td>Title: Mr / Mrs / Ms</td><td>Megszólítás: Mr = férfi; Mrs = férjezett nő; Ms (kiejtés: „miz”) = nő, akár férjezett, akár nem</td></tr><tr><td>Forename(s) / First name</td><td>keresztnév</td></tr><tr><td>Surname / Last name / Family name</td><td>vezetéknév</td></tr><tr><td>Date of birth (DOB)</td><td>születési dátum</td></tr><tr><td>Place of birth</td><td>születési hely</td></tr><tr><td>Sex: male / female</td><td>nem: férfi / nő</td></tr><tr><td>Nationality</td><td>állampolgárság (pl. Hungarian)</td></tr><tr><td>Passport number</td><td>útlevélszám</td></tr><tr><td>House number and street, Town or city, Postcode, Country</td><td>házszám és utca, város, irányítószám, ország</td></tr><tr><td>Telephone number, email address</td><td>telefonszám, e-mail-cím</td></tr><tr><td>Accommodation: with family / hostel / hotel</td><td>szállás: családnál / szállón / szállodában</td></tr><tr><td>applicant</td><td>a jelentkező, aki kitölti</td></tr></table></div>"
+  },
+  {
+   "h": "Fontos szabályok",
+   "html": "<ul><li><strong>Dátum Angliában:</strong> előbb a nap, aztán a hónap, végül az év: 23/01/1978 vagy 23/1/78. (Magyarul fordítva írjuk: 1978. 01. 23.)</li><li><strong>Cím Angliában:</strong> előbb a házszám, utána az utca neve és típusa: <em>24 Elm Road</em>. Aztán a város és az irányítószám. Egy sorban vesszővel: <em>34 Broad Avenue, Greenwood GR21 9TY</em>.</li><li>A saját magyar címedet <strong>ne fordítsd le</strong>, írd úgy, ahogy van (pl. <em>Kossuth utca 5</em>).</li><li>Nevek, városok, országok, nemzetiségek <strong>nagy kezdőbetűvel</strong>: Hungary, Hungarian, London.</li><li>Ha egy kérdésre nem tudsz válaszolni, írd: <strong>n/a</strong> (not applicable = nem vonatkozik rám).</li><li>Olvasd el az egészet kitöltés előtt, és a végén ellenőrizd a helyesírást és az írásjeleket.</li></ul>"
+  },
+  {
+   "h": "Köszönés, bemutatkozás",
+   "html": "<div class='tbl'><table><tr><th>Ha ezt mondják…</th><th>…ezt felelheted</th></tr><tr><td>Hello! / Hi!</td><td>Hi!</td></tr><tr><td>How do you do? (nagyon udvarias első találkozás)</td><td>How do you do?</td></tr><tr><td>This is my sister. (Bemutatom a húgomat.)</td><td>Hello. Nice to meet you.</td></tr><tr><td>Welcome to London!</td><td>Thanks, it's great to be here.</td></tr><tr><td>How was your journey? (Milyen volt az út?)</td><td>It was fine, thanks.</td></tr><tr><td>How are you? (Hogy vagy?)</td><td>I'm fine, thanks.</td></tr></table></div><p>Hasznos mondatok: <em>I'm from Hungary.</em> (Magyarországról jöttem.) – <em>Where are you from?</em> (Honnan jöttél?) – <em>I'm staying with a family.</em> (Családnál lakom.)</p>"
+  }
+ ],
+ "terms": [
+  [
+   "application form",
+   "jelentkezési lap"
+  ],
+  [
+   "surname",
+   "vezetéknév"
+  ],
+  [
+   "forename",
+   "keresztnév"
+  ],
+  [
+   "date of birth (DOB)",
+   "születési dátum"
+  ],
+  [
+   "postcode",
+   "irányítószám"
+  ],
+  [
+   "n/a",
+   "nem vonatkozik rám"
+  ]
+ ],
+ "remember": [
+  "Angol dátum: <strong>nap/hónap/év</strong>.",
+  "Angol cím: <strong>házszám + utca</strong>, aztán város + irányítószám.",
+  "Ms = nő (nem árulja el, férjezett-e)."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Mit jelent a 'surname'?",
+   "options": [
+    "keresztnév",
+    "vezetéknév",
+    "becenév",
+    "születési hely"
+   ],
+   "answer": 1,
+   "explain": "Surname = last name = family name = vezetéknév."
+  },
+  {
+   "type": "mc",
+   "q": "Hogyan írják Angliában 1978. január 23-át?",
+   "options": [
+    "1978/01/23",
+    "01/23/1978",
+    "23/01/1978",
+    "23/1978/01"
+   ],
+   "answer": 2,
+   "explain": "Nap/hónap/év."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik a helyes angol címforma?",
+   "options": [
+    "Road Elm 24",
+    "24 Elm Road",
+    "Elm 24 Road",
+    "Road 24 Elm"
+   ],
+   "answer": 1,
+   "explain": "Házszám, utcanév, utcatípus."
+  },
+  {
+   "type": "tf",
+   "q": "A 'Ms' megszólítás csak férjezett nőre használható.",
+   "answer": false,
+   "explain": "Ms bármely nőre használható; Mrs = férjezett nő."
+  },
+  {
+   "type": "fill",
+   "q": "Mit írsz az űrlapra, ha egy kérdés nem vonatkozik rád? (3 karakter)",
+   "answers": [
+    "n/a",
+    "na",
+    "n a"
+   ],
+   "explain": "n/a = not applicable."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a kérdést a válasszal!",
+   "pairs": [
+    [
+     "How are you?",
+     "I'm fine, thanks."
+    ],
+    [
+     "How was your journey?",
+     "It was fine, thanks."
+    ],
+    [
+     "Welcome to London!",
+     "Thanks, it's great to be here."
+    ],
+    [
+     "This is my sister.",
+     "Hello. Nice to meet you."
+    ]
+   ],
+   "explain": "Ezek a szokásos udvarias válaszok."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent: 'Accommodation: with family'?",
+   "options": [
+    "szállás: családnál",
+    "utazás: családdal",
+    "nemzetiség: családi",
+    "foglalkozás: családanya"
+   ],
+   "answer": 0,
+   "explain": "Accommodation = szállás."
+  },
+  {
+   "type": "fill",
+   "q": "Írd angolul (nagy kezdőbetűvel): magyar (állampolgárság)",
+   "answers": [
+    "Hungarian"
+   ],
+   "explain": "Hungarian – nagy H-val, mert nemzetiség."
+  },
+  {
+   "type": "mc",
+   "q": "Írd 2007. április 2-át angol űrlapra!",
+   "options": [
+    "04/02/2007",
+    "02/04/2007",
+    "2007/04/02",
+    "02/2007/04"
+   ],
+   "answer": 1,
+   "explain": "Nap (02) / hónap (04) / év (2007)."
+  },
+  {
+   "type": "tf",
+   "q": "A saját magyar címünket le kell fordítani angolra (pl. Kossuth Street).",
+   "answer": false,
+   "explain": "A címet úgy írjuk, ahogy van, nem fordítjuk le."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent: 'How do you do?'",
+   "options": [
+    "Mit csinálsz?",
+    "Hogy csinálod?",
+    "udvarias köszönés első találkozáskor",
+    "Hova mész?"
+   ],
+   "answer": 2,
+   "explain": "Hivatalos első találkozáskor mondják; a válasz is: How do you do?"
+  }
+ ],
+ "homework": {
+  "intro": "A tankönyvi oldalakon 8 gyakorlat van. Itt segítek megérteni őket. Az űrlapnál a <strong>saját adataidat</strong> is gyakorolhatod – de ezt csak a füzetedbe írd, ne tedd fel sehova az internetre.",
+  "tasks": [
+   {
+    "n": "1. gyakorlat – megjegyzések párosítása",
+    "ask": "Az A–F magyarázatokat kell párosítani az űrlap 1–6. részeivel.",
+    "how": "Olvasd el, melyik doboz miről szól: dátum, Mr/Mrs/Ms, jelentkező, cím, név, angol cím.",
+    "hints": [
+     "A dátumról szól → Date of birth.",
+     "B megszólítás → Title.",
+     "C 'applicant' → Details of applicant.",
+     "D otthoni cím → Home address.",
+     "E keresztnév/vezetéknév → Forename(s).",
+     "F angol cím → UK address."
+    ]
+   },
+   {
+    "n": "2. gyakorlat – kérdések az űrlapról",
+    "ask": "Az űrlapról kell kiolvasni: teljes név, a tanfolyam hossza, szállás, születési dátum, telefonszám, van-e e-mail-cím.",
+    "how": "Keresd meg a megfelelő sort az űrlapon. Rövid angol mondattal válaszolj, pl. <em>She wants to stay with a family.</em>",
+    "hints": [
+     "A pipa (✓) mutatja a választott lehetőséget."
+    ]
+   },
+   {
+    "n": "3. gyakorlat – dátumok",
+    "ask": "Dátumokat kell átírni űrlapformára.",
+    "how": "Nap/hónap/év számokkal.",
+    "steps": "2nd April 2007 → 02/04/2007<br>9th December 1996 → 09/12/1996<br>21st March 2008 → 21/03/2008<br>19th August 2001 → 19/08/2001"
+   },
+   {
+    "n": "4. gyakorlat – címek",
+    "ask": "Összekevert címrészeket kell sorba rakni, nagybetűkkel és vesszőkkel.",
+    "how": "Sorrend: házszám, utca neve, utca típusa (Road/Street/Avenue), vessző, város, irányítószám.",
+    "steps": "606 Third Avenue, New York, NY 10016<br>34 New Road, Toronto TY16 2PP<br>6b Princes Street, Edinburgh ER3 5HL"
+   },
+   {
+    "n": "5. gyakorlat – tanácsok kiegészítése",
+    "ask": "A három szót (gaps, punctuation, capital letters) kell beírni a tanácsokba.",
+    "how": "Gondold végig: mit kell ellenőrizni? Mit kell kitölteni?",
+    "steps": "Use <strong>capital letters</strong> where necessary. – Check your spelling and <strong>punctuation</strong>. – Fill in all <strong>gaps</strong>."
+   },
+   {
+    "n": "6. gyakorlat – űrlap kitöltése",
+    "ask": "Egy kitalált személy adataiból kell kitölteni az üres űrlapot.",
+    "how": "Sorról sorra haladj. Nézd meg a jegyzetben az adatot, és írd a megfelelő mezőbe. A dátumot nap/hónap/év alakban írd, a nemzetiséget nagy kezdőbetűvel.",
+    "hints": [
+     "'born: Budapest, 8th August 1990' → Place of birth: Budapest; Date of birth: 08/08/1990.",
+     "'course: 3 months' → a 3-month course mellé tegyél pipát.",
+     "'stay with a family' → Accommodation: with family."
+    ]
+   },
+   {
+    "n": "7. gyakorlat – mini párbeszédek",
+    "ask": "A keretből kell kiválasztani a megfelelő választ.",
+    "how": "Lásd fent a „Köszönés, bemutatkozás” táblázatot – ott minden válasz megvan."
+   },
+   {
+    "n": "8. gyakorlat – beszélgetés sorba rendezése",
+    "ask": "Két ember beszélgetését kell helyes sorrendbe rakni (az 1. és a 4. már megvan).",
+    "how": "Mindig nézd meg: mire válaszol a következő mondat? A kérdés után jön a válasz.",
+    "steps": "1. Hi! I'm (fiú neve). → 2. Hi, … Nice to meet you. I'm …, from Poland. → 3. Which part of Poland are you from? → 4. I'm from Katowice… And you? → 5. Me? Oh, I'm from Budapest in Hungary. Where are you staying? → 6. I'm staying with a really nice family. Are you enjoying London? → 7. Yes, very much. It's a fantastic city. Which course are you doing? → 8. I'm doing the four-week course."
+   }
+  ],
+  "note": "✍️ Ezek gyakorló feladatok a tankönyvből. Írd le őket <strong>kézzel a füzetedbe</strong> – írás közben jobban megmarad a nyelvtan és a helyesírás."
+ }
+}

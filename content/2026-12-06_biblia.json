@@ -1,0 +1,196 @@
+{
+ "id": "biblia",
+ "subject": "magyar",
+ "date": "2026-12-06",
+ "title": "A Biblia",
+ "lead": "A Biblia a világirodalom legnagyobb hatású könyve. Valójában sok könyv gyűjteménye. Két fő része van: az <strong>Ószövetség</strong> és az <strong>Újszövetség</strong>.",
+ "sections": [
+  {
+   "h": "Mit jelent a szó?",
+   "html": "<p>A görög <em>büblosz</em> szóból ered: könyvek, iratok, írás. Mindhárom műnem megvan benne: <strong>epika</strong> (pl. a vízözön története), <strong>líra</strong> (a zsoltárok), <strong>dráma</strong>-szerű jelenetek (Jézus szenvedéstörténete).</p><p>A két részt Szent Jeromos fordította latinra és foglalta egybe; ez a <strong>Vulgata</strong> („elterjedt”). Az Ószövetséget már korábban, a Kr. e. 3. században görögre fordították: a hagyomány szerint 70 tudós, ezért a neve <strong>Septuaginta</strong> (hetven).</p>"
+  },
+  {
+   "h": "Ószövetség",
+   "html": "<p>A zsidó vallás szent könyve, nyelve <strong>héber</strong> (kis részben arámi). Kb. a Kr. e. 12. és 2. század közti időszak írásait gyűjti össze.</p><ul><li><strong>Mózes öt könyve (Tóra = törvény):</strong> 1. Teremtés könyve (Genezis): két teremtéstörténet – a hat nap alatti teremtés (a 7. nap pihenőnap), és Ádám a föld porából, Éva Ádám oldalbordájából, az Éden kertje. 2. Kivonulás könyve: a zsidók menekülése Egyiptomból. 3–5.: a mindennapok szabályai, köztük a <strong>tízparancsolat</strong>.</li><li><strong>Prófétai könyvek:</strong> próféta = Isten küldötte, látnok, aki bírálja korát. Nagypróféták: Ézsaiás, Jeremiás, Ezékiel, Dániel. Kispróféták (12), pl. <strong>Jónás</strong>, aki először menekül Isten feladata elől.</li><li><strong>Zsoltárok könyve:</strong> zsoltár = Istenhez szóló, énekelhető vers. Jellemzője a <strong>gondolatritmus</strong> (a gondolatok szabályos ismétlődése).</li></ul>"
+  },
+  {
+   "h": "Újszövetség",
+   "html": "<p>A keresztények szent könyve, nyelve <strong>görög</strong>, a Kr. u. 1–2. században nyerte el végleges formáját.</p><ol><li><strong>A négy evangélium</strong> (evangélium = örömhír): Máté, Márk, Lukács, János. Az első hármat <strong>szinoptikusoknak</strong> (együttlátóknak) hívjuk, mert hasonlóan mesélik el Jézus életét.</li><li><strong>Apostolok cselekedetei</strong> – szerzője Lukács. Az apostolok Jézus 12 tanítványa.</li><li><strong>Apostoli levelek</strong> – 21 levél, a legtöbbet <strong>Pál apostol</strong> írta. Pál eredetileg Saul volt, üldözte a keresztényeket, majd egy látomás után megtért. Innen a szó: <strong>pálfordulás</strong> (hirtelen, teljes véleményváltozás).</li><li><strong>Jelenések könyve</strong> (apokalipszis = látomás) – jelképes látomások a jövőről.</li></ol>"
+  },
+  {
+   "h": "A tékozló fiú – egy példázat",
+   "html": "<p>A <strong>példázat</strong> erkölcsi tanítást hordozó, jelképes kis történet. A tékozló fiú Lukács evangéliumában olvasható. A fiatalabb fiú elkéri az örökségét, elherdálja, majd bűnbánóan hazatér. Az apa szeretettel, ünnepséggel fogadja. Az idősebb, mindig engedelmes fiú megsértődik. A történet a <strong>megbocsátásról</strong> szól, és nyitva hagyja, mit dönt az idősebb fiú – ezt az olvasóra bízza.</p>"
+  },
+  {
+   "h": "A Biblia hatása",
+   "html": "<ul><li>1534: Luther Márton német fordítása</li><li>1590: <strong>Károli Gáspár – Vizsolyi Biblia</strong>, az első teljes magyar fordítás</li><li>Irodalom: Babits Mihály – <em>Jónás könyve</em>; Madách Imre – <em>Az ember tragédiája</em>; Ady, József Attila, Pilinszky versei</li><li>Festészet: Munkácsy Mihály, Leonardo da Vinci; zene: Liszt Ferenc, Kodály Zoltán – <em>Psalmus Hungaricus</em></li></ul>"
+  }
+ ],
+ "terms": [
+  [
+   "Tóra",
+   "Mózes öt könyve; jelentése: törvény."
+  ],
+  [
+   "Genezis",
+   "Teremtés könyve; jelentése: keletkezés."
+  ],
+  [
+   "Evangélium",
+   "Örömhír, jóhír; Jézus életéről szóló könyv."
+  ],
+  [
+   "Példázat",
+   "Jelképes, tanító célú kis történet."
+  ],
+  [
+   "Figura etymologica",
+   "Ugyanaz a szótő más-más toldalékkal: „halálnak halálával halsz”."
+  ],
+  [
+   "Pálfordulás",
+   "Hirtelen, teljes véleményváltozás (Pál apostol megtéréséből)."
+  ]
+ ],
+ "remember": [
+  "Ószövetség: <strong>héber</strong>; Újszövetség: <strong>görög</strong>.",
+  "4 evangélista: Máté, Márk, Lukács, János.",
+  "Első teljes magyar Biblia: <strong>Vizsolyi Biblia, 1590, Károli Gáspár</strong>."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Mi a Biblia két fő része?",
+   "options": [
+    "Tóra és Talmud",
+    "Ószövetség és Újszövetség",
+    "Genezis és Exodus",
+    "Zsoltárok és Levelek"
+   ],
+   "answer": 1,
+   "explain": "Ószövetség és Újszövetség."
+  },
+  {
+   "type": "mc",
+   "q": "Milyen nyelven íródott az Ószövetség nagy része?",
+   "options": [
+    "latin",
+    "görög",
+    "héber",
+    "arámi"
+   ],
+   "answer": 2,
+   "explain": "Héberül, kis részben arámiul."
+  },
+  {
+   "type": "mc",
+   "q": "Milyen nyelven íródott az Újszövetség?",
+   "options": [
+    "görög",
+    "héber",
+    "latin",
+    "magyar"
+   ],
+   "answer": 0,
+   "explain": "Görögül."
+  },
+  {
+   "type": "fill",
+   "q": "Mit jelent az 'evangélium' szó? (egy szó: ...hír)",
+   "answers": [
+    "örömhír",
+    "jóhír",
+    "jo hir",
+    "orom hir"
+   ],
+   "explain": "Örömhír, jóhír."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd!",
+   "pairs": [
+    [
+     "Vulgata",
+     "latin fordítás"
+    ],
+    [
+     "Septuaginta",
+     "görög fordítás, 70 tudós"
+    ],
+    [
+     "Vizsolyi Biblia",
+     "első teljes magyar fordítás"
+    ]
+   ],
+   "explain": "Ezek a fontos fordítások."
+  },
+  {
+   "type": "tf",
+   "q": "A szinoptikus evangélisták: Máté, Márk és Lukács.",
+   "answer": true,
+   "explain": "Ők hasonlóan („együttlátva”) mesélik el Jézus életét."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent a 'pálfordulás'?",
+   "options": [
+    "hirtelen, teljes véleményváltozás",
+    "egy tánc",
+    "egy imádság",
+    "egy utazás"
+   ],
+   "answer": 0,
+   "explain": "Saul üldözőből Pál apostol lett."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik a 'figura etymologica' példája?",
+   "options": [
+    "„Halálnak halálával halsz”",
+    "„Szép a nap”",
+    "„Jó napot!”",
+    "„Kék ég”"
+   ],
+   "answer": 0,
+   "explain": "Ugyanaz a szótő (hal-) ismétlődik más toldalékkal."
+  },
+  {
+   "type": "tf",
+   "q": "A tékozló fiú történetében az apa elküldi a hazatérő fiát.",
+   "answer": false,
+   "explain": "Szeretettel fogadja – a megbocsátásról szól."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik próféta menekült Isten feladata elől?",
+   "options": [
+    "Dániel",
+    "Jónás",
+    "Mózes",
+    "Ezékiel"
+   ],
+   "answer": 1,
+   "explain": "Jónás – Babits is írt róla (Jónás könyve)."
+  },
+  {
+   "type": "fill",
+   "q": "Melyik évben jelent meg a Vizsolyi Biblia? (évszám)",
+   "answers": [
+    "1590"
+   ],
+   "explain": "1590-ben, Károli Gáspár fordításában."
+  },
+  {
+   "type": "mc",
+   "q": "Mi a zsoltár?",
+   "options": [
+    "Istenhez szóló, énekelhető vers",
+    "egy próféta neve",
+    "egy város",
+    "tízparancsolat"
+   ],
+   "answer": 0,
+   "explain": "A Zsoltárok könyve 150 ilyen verset tartalmaz."
+  }
+ ]
+}

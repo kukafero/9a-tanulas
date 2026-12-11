@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2027-01-08",
+  "type": "hatarido",
+  "title": "Fizika feladatsor – beadás",
+  "text": "A fizika feladatsor kézzel írt megoldását kell eljuttatni az iskolába, vagy lefotózva elküldeni a tanárnak.",
+  "link": "temak/fizika-feladatsor.html"
+ },
+ {
+  "date": "2027-01-08",
+  "type": "hatarido",
+  "title": "Matematika feladatsor – beadás",
+  "text": "Kézzel írt megoldás. A határidőt a fizika bejegyzés adta meg mindkét feladatsorra; ha bizonytalan vagy, kérdezd meg a tanárt.",
+  "link": "temak/matek-feladatsor.html"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "kozlemeny",
+  "title": "Új feladatsorok: matematika és fizika",
+  "text": "A tanár két feladatsort tett fel (matek: december 7., fizika: december 9.). Határidő: 2027. január 8.",
+  "link": "temak/matek-feladatsor.html"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "kozlemeny",
+  "title": "Biológia feladatlap a félévi jegyhez",
+  "text": "Genetika feladatlap. Fel kell rá írni a beíratkozott nevet és az osztályt. Pontos határidő nincs megadva (félév vége). A beadás módját kérdezd a tanártól.",
+  "link": "temak/genetika-feladatlap.html"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "orarend-valtozas",
+  "title": "Elmaradt a földrajzóra",
+  "text": "A november 17-i (keddi) földrajzóra elmaradt."
+ },
+ {
+  "date": "2026-11-13",
+  "type": "hatarido",
+  "title": "Thébai mondakör feladatlap – beadás (lejárt)",
+  "text": "Kézzel írva, papíron a titkárságon vagy lefotózva. Ha még nem adtad be, kérdezd meg a tanárt.",
+  "link": "temak/thebai-feladatlap.html"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "orarend-valtozas",
+  "title": "Elmaradt az angolóra",
+  "text": "Azon a héten pénteken nem volt angolóra; a tananyagot feltöltötte a tanár.",
+  "link": "temak/angol-alapnyelvtan.html"
+ },
+ {
+  "date": "2026-10-02",
+  "type": "orarend-valtozas",
+  "title": "Indul a jelenléti oktatás",
+  "text": "A következő héttől (október 5.) jelenléti oktatás az iskolában. Az első hét B-hét volt. A tanár kérte, hogy aki teheti, járjon be az órákra."
+ },
+ {
+  "date": "2026-10-02",
+  "type": "orarend-valtozas",
+  "title": "Keddi magyaróra 16:30-kor",
+  "text": "Az első jelenléti héten a keddi magyaróra kivételesen 16:30-kor kezdődött 16:00 helyett."
+ }
+]

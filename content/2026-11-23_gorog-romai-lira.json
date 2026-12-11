@@ -1,0 +1,181 @@
+{
+ "id": "gorog-romai-lira",
+ "subject": "magyar",
+ "date": "2026-11-23",
+ "title": "Ókori görög és római líra",
+ "lead": "Amikor az eposzok kora lejárt, a költők már nem hősökről, hanem <strong>a saját érzéseikről</strong> kezdtek írni: szerelemről, barátságról, hazáról, boldogságról.",
+ "sections": [
+  {
+   "h": "Miért változott meg a költészet?",
+   "html": "<p>A Kr. e. 7–6. században a görög társadalom nagyot változott: megdöntötték a királyságot, nőttek a vagyoni különbségek. Az embereket már nem a dicső múlt, hanem a <strong>jelen</strong> érdekelte. Így előlépett a költő, és <strong>egyéni érzelmekről</strong> írt.</p><p>Új műfajok:</p><ul><li><strong>Epigramma:</strong> eredetileg sírfelirat. Rövid, egy bölcs gondolatot mond ki. Két része van: hosszabb előkészítés + rövid <strong>csattanó</strong>.</li><li><strong>Elégia:</strong> fájdalmas, szomorú dologról szól, de megbékélő, csendes hangon.</li></ul>"
+  },
+  {
+   "h": "Görög költők",
+   "html": "<ul><li><strong>Szapphó</strong> – az első híres költőnő. Fő témája a szerelem. Versei: <em>Édesanyám, nem perdül a rokka…</em> (a rosszul forgó rokka a lélek zavarát jelképezi) és <em>Úgy tűnik nékem…</em> (a féltékenység érzése; a költő saját érzéseit elemzi).</li><li><strong>Alkaiosz</strong> – bordalairól lett híres.</li><li><strong>Anakreón</strong> – szintén e kor költője.</li></ul>"
+  },
+  {
+   "h": "Római költők",
+   "html": "<p>A rómaiak a görögöket tekintették példaképnek, és újraalkották, amit tőlük átvettek.</p><ul><li><strong>Catullus</strong> – független szellem, nem érdekelte a politika. Fő élménye a <strong>Lesbia-szerelem</strong>. Versei: <em>Éljünk, Lesbia</em> (az élet rövid, élvezzük ki a szerelmet), <em>Lesbia madárkája</em>, és a híres kétsoros epigramma: <em>Gyűlölök és szeretek</em> – egyszerre két ellentétes érzés.</li><li><strong>Vergilius</strong> – a római irodalom aranykorának költője. Pásztorverseket (eklogákat) és egy nagy eposzt írt: <em>Aeneis</em> (a trójai hősök új hazát keresnek Itáliában).</li><li><strong>Horatius</strong> – egy felszabadított rabszolga fia. Ódákat (carmeneket) írt. A <em>Thaliarchushoz</em> című versében azt tanácsolja: <strong>élj a mának</strong>, élvezd a jelen örömeit. A <em>Licinius Murenához</em> versében a <strong>mértéktartást</strong> („arany középút”) dicséri: az élet olyan, mint egy viharos tengeri út, kerülni kell a szélsőségeket.</li></ul>"
+  }
+ ],
+ "terms": [
+  [
+   "Líra",
+   "Az érzelmeket, gondolatokat kifejező költészet."
+  ],
+  [
+   "Epigramma",
+   "Rövid vers, előkészítő rész + csattanó."
+  ],
+  [
+   "Elégia",
+   "Szomorú témáról szóló, megbékélő hangú vers."
+  ],
+  [
+   "Óda (carmen)",
+   "Fenséges témáról szóló, emelkedett hangú vers."
+  ],
+  [
+   "Ekloga",
+   "Pásztorköltemény."
+  ],
+  [
+   "Arany középút",
+   "Horatius tanácsa: kerüld a végleteket, légy mértéktartó."
+  ],
+  [
+   "Allegória",
+   "Végig vitt kép: pl. az élet = hajóút."
+  ]
+ ],
+ "remember": [
+  "<strong>Szapphó</strong>: az első híres költőnő, a szerelem költője.",
+  "<strong>Catullus</strong>: Lesbia-versek, <em>Gyűlölök és szeretek</em>.",
+  "<strong>Vergilius</strong>: Aeneis.",
+  "<strong>Horatius</strong>: élj a mának; arany középút."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Ki az első híres költőnő?",
+   "options": [
+    "Lesbia",
+    "Szapphó",
+    "Antigoné",
+    "Pénelopé"
+   ],
+   "answer": 1,
+   "explain": "Szapphó görög költőnő, fő témája a szerelem."
+  },
+  {
+   "type": "mc",
+   "q": "Mi volt eredetileg az epigramma?",
+   "options": [
+    "dal",
+    "sírfelirat",
+    "színdarab",
+    "levél"
+   ],
+   "answer": 1,
+   "explain": "Sírfeliratként kezdődött, ezért rövid."
+  },
+  {
+   "type": "fill",
+   "q": "Az epigramma végén lévő meglepő, rövid rész neve:",
+   "answers": [
+    "csattanó",
+    "csattano"
+   ],
+   "explain": "Előkészítés + csattanó."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a költőt a művével!",
+   "pairs": [
+    [
+     "Catullus",
+     "Gyűlölök és szeretek"
+    ],
+    [
+     "Vergilius",
+     "Aeneis"
+    ],
+    [
+     "Horatius",
+     "Thaliarchushoz"
+    ],
+    [
+     "Szapphó",
+     "Édesanyám, nem perdül a rokka"
+    ]
+   ],
+   "explain": "Ezek a legfontosabb művek."
+  },
+  {
+   "type": "tf",
+   "q": "Catullust nagyon érdekelte a politika, közéleti verseket írt.",
+   "answer": false,
+   "explain": "Független szellem volt, a magánélete, főleg a Lesbia-szerelem foglalkoztatta."
+  },
+  {
+   "type": "mc",
+   "q": "Mit tanácsol Horatius a Thaliarchushoz című versben?",
+   "options": [
+    "gyűjts vagyont",
+    "élj a mának, élvezd a jelent",
+    "menj háborúba",
+    "ne szeress"
+   ],
+   "answer": 1,
+   "explain": "A pillanat örömét kell élvezni."
+  },
+  {
+   "type": "mc",
+   "q": "Mit jelent az „arany középút”?",
+   "options": [
+    "mindig a legtöbbet kell akarni",
+    "kerülni kell a szélsőségeket, mértéktartónak lenni",
+    "aranyat kell gyűjteni",
+    "középen kell ülni"
+   ],
+   "answer": 1,
+   "explain": "Horatius a mértéktartást dicséri."
+  },
+  {
+   "type": "tf",
+   "q": "A Licinius Murenához című versben az élet egy viharos tengeri úthoz hasonlít.",
+   "answer": true,
+   "explain": "Ez a hajó-allegória."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik műfaj szól szomorú dologról megbékélő hangon?",
+   "options": [
+    "elégia",
+    "óda",
+    "komédia",
+    "eposz"
+   ],
+   "answer": 0,
+   "explain": "Az elégia."
+  },
+  {
+   "type": "tf",
+   "q": "A római költők a görögöket tekintették példaképüknek.",
+   "answer": true,
+   "explain": "Átvették és továbbfejlesztették a görög hagyományt."
+  },
+  {
+   "type": "mc",
+   "q": "Mit fejez ki a 'Gyűlölök és szeretek'?",
+   "options": [
+    "boldog szerelmet",
+    "két ellentétes érzést egyszerre",
+    "hazaszeretetet",
+    "egy háborút"
+   ],
+   "answer": 1,
+   "explain": "A hűtlen kedves iránt egyszerre érez gyűlöletet és szerelmet."
+  }
+ ]
+}

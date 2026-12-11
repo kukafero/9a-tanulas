@@ -1,0 +1,117 @@
+[
+  {
+    "id": "eposz-odusszeia",
+    "subject": "magyar",
+    "date": "2026-10-11",
+    "title": "Az eposz és az Odüsszeia",
+    "page": "temak/eposz-odusszeia.html"
+  },
+  {
+    "id": "gorog-drama",
+    "subject": "magyar",
+    "date": "2026-10-11",
+    "title": "A görög dráma",
+    "page": "temak/gorog-drama.html"
+  },
+  {
+    "id": "mufajok",
+    "subject": "magyar",
+    "date": "2026-10-11",
+    "title": "Műnemek és műfajok",
+    "page": "temak/mufajok.html"
+  },
+  {
+    "id": "antigone",
+    "subject": "magyar",
+    "date": "2026-10-29",
+    "title": "Szophoklész: Antigoné és a thébai mondakör",
+    "page": "temak/antigone.html"
+  },
+  {
+    "id": "thebai-feladatlap",
+    "subject": "magyar",
+    "date": "2026-10-29",
+    "title": "Thébai mondakör – ellenőrző feladatlap",
+    "page": "temak/thebai-feladatlap.html",
+    "deadline": "2026-11-13"
+  },
+  {
+    "id": "angol-alapnyelvtan",
+    "subject": "angol",
+    "date": "2026-11-04",
+    "title": "Angol alapnyelvtan: névmások, a 'to be', a/an, there is",
+    "page": "temak/angol-alapnyelvtan.html"
+  },
+  {
+    "id": "angol-application-form",
+    "subject": "angol",
+    "date": "2026-11-04",
+    "title": "Angol: űrlap kitöltése és bemutatkozás",
+    "page": "temak/angol-application-form.html"
+  },
+  {
+    "id": "sejt-virus-bakterium",
+    "subject": "biologia",
+    "date": "2026-11-11",
+    "title": "Szerveződési szintek, sejt, vírus, baktérium",
+    "page": "temak/sejt-virus-bakterium.html"
+  },
+  {
+    "id": "genetika-feladatlap",
+    "subject": "biologia",
+    "date": "2026-11-21",
+    "title": "Genetikai alapismeretek – feladatlap",
+    "page": "temak/genetika-feladatlap.html"
+  },
+  {
+    "id": "gorog-romai-lira",
+    "subject": "magyar",
+    "date": "2026-11-23",
+    "title": "Ókori görög és római líra",
+    "page": "temak/gorog-romai-lira.html"
+  },
+  {
+    "id": "kommunikacio",
+    "subject": "magyar",
+    "date": "2026-11-23",
+    "title": "A kommunikációs folyamat tényezői és funkciói",
+    "page": "temak/kommunikacio.html"
+  },
+  {
+    "id": "biblia",
+    "subject": "magyar",
+    "date": "2026-12-06",
+    "title": "A Biblia",
+    "page": "temak/biblia.html"
+  },
+  {
+    "id": "kozepkori-kultura",
+    "subject": "tortenelem",
+    "date": "2026-12-06",
+    "title": "A középkori kultúra",
+    "page": "temak/kozepkori-kultura.html"
+  },
+  {
+    "id": "nem-nyelvi-jelek",
+    "subject": "magyar",
+    "date": "2026-12-06",
+    "title": "A kommunikáció nem nyelvi jelei",
+    "page": "temak/nem-nyelvi-jelek.html"
+  },
+  {
+    "id": "matek-feladatsor",
+    "subject": "matek",
+    "date": "2026-12-07",
+    "title": "Matematika feladatsor: halmazok, kombinatorika, törtek",
+    "page": "temak/matek-feladatsor.html",
+    "deadline": "2027-01-08"
+  },
+  {
+    "id": "fizika-feladatsor",
+    "subject": "fizika",
+    "date": "2026-12-09",
+    "title": "Fizika feladatsor: mozgások, erők, energia",
+    "page": "temak/fizika-feladatsor.html",
+    "deadline": "2027-01-08"
+  }
+]

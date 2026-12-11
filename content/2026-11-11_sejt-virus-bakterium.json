@@ -1,0 +1,201 @@
+{
+ "id": "sejt-virus-bakterium",
+ "subject": "biologia",
+ "date": "2026-11-11",
+ "title": "Szerveződési szintek, sejt, vírus, baktérium",
+ "lead": "Az élővilág „építőkockáktól” a teljes élőlényig épül fel. Az élet legkisebb egysége a <strong>sejt</strong>. A baktérium egyetlen sejt, a vírus viszont nem is sejt. A tananyag a nemzeti tankönyv (nkp.hu) leckéiben van, lent megtalálod a linkeket.",
+ "sections": [
+  {
+   "h": "Szerveződési szintek – a kicsitől a nagyig",
+   "html": "<ol><li><strong>molekula</strong> (pl. víz, fehérje, DNS)</li><li><strong>sejtalkotó</strong> (pl. sejtmag, mitokondrium)</li><li><strong>sejt</strong> – az élet legkisebb egysége</li><li><strong>szövet</strong> – hasonló sejtek csoportja (pl. izomszövet)</li><li><strong>szerv</strong> – több szövetből (pl. szív)</li><li><strong>szervrendszer</strong> (pl. keringési rendszer)</li><li><strong>egyed</strong> – egy élőlény (pl. egy ember)</li><li>felette: <strong>populáció</strong> (egy faj egyedei egy helyen), <strong>életközösség</strong>, <strong>bioszféra</strong></li></ol><p>Hasonlat: betű → szó → mondat → bekezdés → könyv. Minden szint az előzőből épül.</p>"
+  },
+  {
+   "h": "A sejt",
+   "html": "<p>Minden élőlény sejtekből áll. Fő részei:</p><ul><li><strong>sejthártya</strong> – körülveszi a sejtet, szabályozza, mi mehet be és ki (mint egy kerítés kapuval),</li><li><strong>sejtplazma</strong> – a kocsonyás belső anyag,</li><li><strong>sejtmag</strong> – itt van az örökítőanyag (DNS), ez „irányít”,</li><li><strong>mitokondrium</strong> – energiát termel („erőmű”),</li><li>növényi sejtben ezen kívül: <strong>sejtfal</strong> (merev váz), <strong>zöld színtest</strong> (fotoszintézis), nagy <strong>vakuólum</strong>.</li></ul><p>Két nagy sejttípus: <strong>valódi sejtmagvas</strong> sejt (állat, növény, gomba, ember) és <strong>sejtmag nélküli</strong> (előmagvas) sejt – ilyenek a baktériumok.</p>"
+  },
+  {
+   "h": "A baktérium",
+   "html": "<p>Egyetlen sejtből álló, nagyon kicsi élőlény. <strong>Nincs valódi sejtmagja</strong>: a DNS szabadon van a sejtplazmában. Van sejtfala, sokuknak ostora (mozgáshoz). Gyorsan, kettéosztódással szaporodnak.</p><ul><li><strong>Hasznos</strong> baktériumok: a joghurt, kefir, savanyú káposzta készítése; a bélflóra, ami segít az emésztésben; a lebontók a természetben.</li><li><strong>Kórokozók</strong>: pl. torokgyulladás, szalmonella. Ellenük <strong>antibiotikum</strong> segít.</li></ul>"
+  },
+  {
+   "h": "A vírus",
+   "html": "<p>A vírus <strong>nem sejt</strong>. Csak örökítőanyagból (DNS vagy RNS) és egy fehérjeburokból áll. <strong>Önmagában nem él</strong>: nem táplálkozik, nem szaporodik. Csak egy élő sejtbe bejutva tud sokszorozódni, és közben a sejtet károsítja.</p><p>Vírus okozza pl. az influenzát, a náthát, a COVID-19-et, a bárányhimlőt. <strong>Az antibiotikum a vírusok ellen nem hat!</strong> Ellenük a védőoltás és az immunrendszer véd.</p>"
+  },
+  {
+   "h": "Baktérium vagy vírus? – összehasonlítás",
+   "html": "<div class='tbl'><table><tr><th></th><th>Baktérium</th><th>Vírus</th></tr><tr><td>Sejt?</td><td>igen, egysejtű</td><td>nem</td></tr><tr><td>Sejtmag</td><td>nincs valódi</td><td>nincs (sejt sincs)</td></tr><tr><td>Önálló élet</td><td>igen</td><td>nem, csak élő sejtben szaporodik</td></tr><tr><td>Méret</td><td>kicsi (mikroszkóppal látható)</td><td>még sokkal kisebb</td></tr><tr><td>Gyógyszer</td><td>antibiotikum</td><td>az antibiotikum nem hat; védőoltás</td></tr></table></div>"
+  }
+ ],
+ "terms": [
+  [
+   "Sejt",
+   "Az élet legkisebb önálló egysége."
+  ],
+  [
+   "Szövet",
+   "Hasonló felépítésű és működésű sejtek csoportja."
+  ],
+  [
+   "Sejtmag",
+   "A sejt irányító része, benne a DNS."
+  ],
+  [
+   "Baktérium",
+   "Egysejtű élőlény valódi sejtmag nélkül."
+  ],
+  [
+   "Vírus",
+   "Nem sejtes kórokozó, csak élő sejtben szaporodik."
+  ],
+  [
+   "Antibiotikum",
+   "Baktériumok elleni gyógyszer."
+  ]
+ ],
+ "remember": [
+  "Szintek: molekula → sejt → szövet → szerv → szervrendszer → egyed.",
+  "A baktérium él, a vírus csak sejtben „éled fel”.",
+  "Antibiotikum: <strong>csak baktérium ellen</strong>."
+ ],
+ "links": [
+  {
+   "href": "https://www.nkp.hu/tankonyv/biologia_9_10_i_nat2020_b/lecke_02_004",
+   "text": "Tankönyv (nkp.hu) – 1. lecke"
+  },
+  {
+   "href": "https://www.nkp.hu/tankonyv/biologia_9_10_i_nat2020_b/lecke_02_05",
+   "text": "Tankönyv (nkp.hu) – 2. lecke"
+  },
+  {
+   "href": "https://www.nkp.hu/tankonyv/biologia_9_10_i_nat2020_b/lecke_02_006",
+   "text": "Tankönyv (nkp.hu) – 3. lecke"
+  },
+  {
+   "href": "https://www.nkp.hu/tankonyv/biologia_9_10_i_nat2020_b/lecke_02_008",
+   "text": "Tankönyv (nkp.hu) – 4. lecke"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Mi az élet legkisebb önálló egysége?",
+   "options": [
+    "molekula",
+    "sejt",
+    "szerv",
+    "vírus"
+   ],
+   "answer": 1,
+   "explain": "A sejt."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik a helyes sorrend kicsitől a nagyig?",
+   "options": [
+    "sejt → szövet → szerv → szervrendszer",
+    "szerv → sejt → szövet → szervrendszer",
+    "szövet → sejt → szerv → egyed",
+    "sejt → szerv → szövet → egyed"
+   ],
+   "answer": 0,
+   "explain": "Sejtekből szövet, szövetekből szerv, szervekből szervrendszer."
+  },
+  {
+   "type": "tf",
+   "q": "A vírus egysejtű élőlény.",
+   "answer": false,
+   "explain": "A vírus nem sejt, csak örökítőanyag és fehérjeburok."
+  },
+  {
+   "type": "tf",
+   "q": "Az antibiotikum a vírusok ellen nem hatásos.",
+   "answer": true,
+   "explain": "Csak a baktériumok ellen hat. Influenzára, náthára nem jó."
+  },
+  {
+   "type": "mc",
+   "q": "Mi hiányzik a baktériumból?",
+   "options": [
+    "sejthártya",
+    "valódi sejtmag",
+    "DNS",
+    "sejtplazma"
+   ],
+   "answer": 1,
+   "explain": "A DNS szabadon van a plazmában, nincs körülötte maghártya."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik betegséget okozza vírus?",
+   "options": [
+    "influenza",
+    "szalmonella-fertőzés",
+    "tüdőgyulladás minden esetben",
+    "fogszuvasodás"
+   ],
+   "answer": 0,
+   "explain": "Az influenza vírusos betegség."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a sejt részét a feladatával!",
+   "pairs": [
+    [
+     "sejtmag",
+     "irányít, benne a DNS"
+    ],
+    [
+     "mitokondrium",
+     "energiát termel"
+    ],
+    [
+     "sejthártya",
+     "határol, szabályozza az anyagforgalmat"
+    ],
+    [
+     "zöld színtest",
+     "fotoszintézis a növényben"
+    ]
+   ],
+   "explain": "Ezek a sejt legfontosabb részei."
+  },
+  {
+   "type": "fill",
+   "q": "Hogy hívjuk a hasonló sejtek csoportját? (egy szó)",
+   "answers": [
+    "szövet"
+   ],
+   "explain": "Pl. izomszövet, idegszövet."
+  },
+  {
+   "type": "tf",
+   "q": "Vannak hasznos baktériumok is, pl. a joghurt készítésénél.",
+   "answer": true,
+   "explain": "A tejsavbaktériumok hasznosak; a bélflóra is segít az emésztésben."
+  },
+  {
+   "type": "mc",
+   "q": "Hogyan szaporodik a vírus?",
+   "options": [
+    "kettéosztódással a vízben",
+    "csak egy élő sejtbe jutva",
+    "spórával",
+    "magokkal"
+   ],
+   "answer": 1,
+   "explain": "Élő sejtben sokszorozódik, közben károsítja azt."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik csak a növényi sejtben van meg?",
+   "options": [
+    "sejtmag",
+    "sejthártya",
+    "sejtfal és zöld színtest",
+    "sejtplazma"
+   ],
+   "answer": 2,
+   "explain": "Az állati sejtnek nincs sejtfala és zöld színteste."
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "id": "thebai-feladatlap",
+ "subject": "magyar",
+ "date": "2026-10-29",
+ "title": "Thébai mondakör – ellenőrző feladatlap",
+ "lead": "Ez egy 18 kérdéses feladatlap a thébai mondakörről. A válaszokat az előző órai anyagban (Antigoné és a thébai mondakör) lehet megtalálni. Először olvasd el a <a href='antigone.html'>magyarázó oldalt</a>!",
+ "deadline": {
+  "date": "2026-11-13",
+  "text": "Kézzel írva kellett beadni: papíron az iskola titkárságán vagy lefotózva elküldve a tanárnak. Ha még nem adtad be, kérdezd meg a tanárt, beadhatod-e később.",
+  "short": "kézzel írva"
+ },
+ "sections": [
+  {
+   "h": "Miről szól a feladatlap?",
+   "html": "<p>A kérdések időrendben végigmennek Oidipusz és családja történetén, három részben:</p><ol><li><strong>Származás és jóslat</strong> (1–6. kérdés)</li><li><strong>A jóslat beteljesülése</strong> (7–12. kérdés)</li><li><strong>Felismerés és testvérviszály</strong> (13–18. kérdés)</li></ol><p>A feladatlap azt kéri, hogy <strong>pontos neveket</strong> írj, és mutasd meg, <strong>miért</strong> történtek a dolgok (ok és következmény). Tipp: írj egész mondatokat, például: „Azért …, mert …”.</p>"
+  },
+  {
+   "h": "A család – mindig nézd meg, ha összekevered a neveket",
+   "html": "<ul><li><strong>Laiosz</strong> – Thébai királya, Oidipusz vér szerinti apja</li><li><strong>Iokaszté</strong> – Laiosz felesége, Oidipusz anyja, később a felesége</li><li><strong>Polübosz és Periboia</strong> – korinthoszi királyi pár, a nevelőszülők</li><li><strong>Gyerekek:</strong> Polüneikész, Eteoklész, Antigoné, Iszméné</li><li><strong>Kreón</strong> – Iokaszté testvére</li><li><strong>Teiresziász</strong> – vak jós</li><li><strong>Adrasztosz</strong> – argoszi király, Polüneikész apósa</li></ul>"
+  }
+ ],
+ "remember": [
+  "A jóslatnak <strong>két része</strong> van: 1. megöli az apját, 2. feleségül veszi az anyját.",
+  "Az első rész a hármas útkereszteződésnél, a második a Szphinx legyőzése után teljesül."
+ ],
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "Melyik városban uralkodott Laiosz?",
+   "options": [
+    "Korinthosz",
+    "Thébai",
+    "Athén",
+    "Argosz"
+   ],
+   "answer": 1,
+   "explain": "Laiosz és Iokaszté Thébai királyi párja volt."
+  },
+  {
+   "type": "mc",
+   "q": "Melyik hegyre kellett kitenni a csecsemőt?",
+   "options": [
+    "Olümposz",
+    "Kithairón",
+    "Parnasszosz",
+    "Ida"
+   ],
+   "answer": 1,
+   "explain": "A Kithairón hegyre."
+  },
+  {
+   "type": "match",
+   "q": "Párosítsd a helyet az eseménnyel!",
+   "pairs": [
+    [
+     "Korinthosz",
+     "itt nevelkedett Oidipusz"
+    ],
+    [
+     "Delphoi",
+     "itt kaptak jóslatot"
+    ],
+    [
+     "Kolónosz",
+     "itt talált menedéket és halt meg Oidipusz"
+    ],
+    [
+     "Argosz",
+     "ide került Polüneikész"
+    ]
+   ],
+   "explain": "Ezek a mondakör fontos helyszínei."
+  },
+  {
+   "type": "tf",
+   "q": "Oidipusz azért nem ment vissza Korinthoszba, mert nem akart ártani azoknak, akiket a szüleinek hitt.",
+   "answer": true,
+   "explain": "Azt hitte, Polübosz és Periboia a valódi szülei."
+  },
+  {
+   "type": "mc",
+   "q": "Ki küldte a Szphinxet Thébaira büntetésül?",
+   "options": [
+    "Zeusz",
+    "Héra",
+    "Apollón",
+    "Athéné"
+   ],
+   "answer": 1,
+   "explain": "Héra, mert Laiosz megsértette az istennőt."
+  },
+  {
+   "type": "fill",
+   "q": "Ki fedte fel Oidipusz előtt az igazságot? (név)",
+   "answers": [
+    "Teiresziász",
+    "Teiresziasz",
+    "Tiresias"
+   ],
+   "explain": "A vak jós, Teiresziász."
+  },
+  {
+   "type": "mc",
+   "q": "Hogyan reagált Oidipusz a titok kiderülésére?",
+   "options": [
+    "megvakította magát és száműzetésbe ment",
+    "király maradt",
+    "háborút indított",
+    "elfelejtette"
+   ],
+   "answer": 0,
+   "explain": "Iokaszté megölte magát, Oidipusz megvakíttatta magát és elhagyta a várost."
+  },
+  {
+   "type": "mc",
+   "q": "Ki kísérte Oidipuszt a száműzetésben?",
+   "options": [
+    "Iszméné",
+    "Antigoné",
+    "Kreón",
+    "Polüneikész"
+   ],
+   "answer": 1,
+   "explain": "A lánya, Antigoné."
+  },
+  {
+   "type": "tf",
+   "q": "Eteoklész az első év után átadta a trónt Polüneikésznek.",
+   "answer": false,
+   "explain": "Nem adta át, sőt száműzte a testvérét – így szegte meg az egyezséget."
+  },
+  {
+   "type": "mc",
+   "q": "Hogyan végződött a két testvér párviadala?",
+   "options": [
+    "Eteoklész győzött",
+    "Polüneikész győzött",
+    "mindketten meghaltak",
+    "kibékültek"
+   ],
+   "answer": 2,
+   "explain": "Megölték egymást."
+  },
+  {
+   "type": "match",
+   "q": "Melyik dráma miről szól?",
+   "pairs": [
+    [
+     "Oidipusz Kolónoszban",
+     "Oidipusz menedéke és halála"
+    ],
+    [
+     "Heten Thébai ellen",
+     "a hét vezér támadása a város ellen"
+    ],
+    [
+     "Antigoné",
+     "a temetési tilalom és Antigoné tette"
+    ]
+   ],
+   "explain": "Mindhárom a thébai mondakörhöz kapcsolódik."
+  },
+  {
+   "type": "mc",
+   "q": "Milyen rokonságban állt Kreón Iokasztéval?",
+   "options": [
+    "a fia",
+    "a testvére",
+    "az apja",
+    "a férje"
+   ],
+   "answer": 1,
+   "explain": "Kreón Iokaszté testvére (fivére)."
+  }
+ ],
+ "homework": {
+  "intro": "Minden kérdésnél leírom, mit kérdeznek, és mire figyelj. A „megoldás menete” csak kulcsszavakat ad – ebből <strong>te fogalmazz egész mondatokat</strong>.",
+  "tasks": [
+   {
+    "n": "1. kérdés – vér szerinti szülők",
+    "ask": "Ki volt Oidipusz igazi apja és anyja, és hol voltak királyok?",
+    "how": "Két nevet és egy várost kell írnod.",
+    "steps": "Laiosz és Iokaszté – Thébai királya és királynéja."
+   },
+   {
+    "n": "2. kérdés – a jóslat",
+    "ask": "Mit mondott a Püthia Laiosznak? Mindkét részét írd le!",
+    "how": "Számozd meg: 1. rész, 2. rész.",
+    "steps": "1. a fia megöli őt; 2. a fia feleségül veszi a saját anyját."
+   },
+   {
+    "n": "3. kérdés – Laiosz tette",
+    "ask": "Mit csinált Laiosz a csecsemővel, és mit bízott a szolgára?",
+    "how": "Két dolog: amit ő tett, és amit a szolgától kért.",
+    "steps": "Átszúrta a bokáit; a szolgának ki kellett tennie a Kithairón hegyre."
+   },
+   {
+    "n": "4. kérdés – megmenekülés",
+    "ask": "Hogyan maradt életben a baba, kik nevelték, hol?",
+    "how": "Szolga → pásztor → király.",
+    "steps": "A szolga megsajnálta, pásztornak adta; Korinthoszba vitték, Polübosz és Periboia nevelte."
+   },
+   {
+    "n": "5. kérdés – a név",
+    "ask": "Mit jelent az Oidipusz név, mire utal?",
+    "how": "Kapcsold össze a 3. kérdéssel.",
+    "steps": "„Dagadt lábú” – az átszúrt bokákra utal."
+   },
+   {
+    "n": "6. kérdés – Delphoi",
+    "ask": "Miért ment a jósdához, és miért nem tért haza?",
+    "how": "Ok: valaki gúnyolta. Következmény: a jóslat miatt elkerülte Korinthoszt.",
+    "steps": "Egy lakomán kicsúfolták, hogy nem hasonlít a szüleire; ugyanazt a jóslatot kapta; nem akart ártani a nevelőszüleinek, akiket valódinak hitt."
+   },
+   {
+    "n": "7. kérdés – hármas útkereszteződés",
+    "ask": "Mi történt ott, és miért ez a jóslat első része?",
+    "how": "Írd le az eseményt, aztán: „Ez azért…, mert…”.",
+    "steps": "Összeveszett a szekér utasával, megölte a kocsist, az utast a lovak eltaposták. Az utas Laiosz volt, az apja – így teljesült, hogy megöli az apját."
+   },
+   {
+    "n": "8. kérdés – a Szphinx",
+    "ask": "Hogy nézett ki és mit csinált?",
+    "how": "Külső + fenyegetés.",
+    "steps": "Oroszlántestű, női arcú, kígyófarkú, szárnyas szörny; rejtvényt adott fel, és aki nem tudta, azt megette."
+   },
+   {
+    "n": "9. kérdés – a rejtvény",
+    "ask": "Mi a megfejtés, mit jelent a 4, 2 és 3 láb?",
+    "how": "A három életkort írd le.",
+    "steps": "Az ember: csecsemőként négykézláb, felnőttként két lábon, idősen bottal (3 láb)."
+   },
+   {
+    "n": "10. kérdés – a jutalom",
+    "ask": "Mit kapott Oidipusz, és miért teljesült a jóslat második fele?",
+    "how": "Jutalom + kapcsolat a jóslattal.",
+    "steps": "Király lett, és feleségül kapta Iokasztét, az özvegy királynét – aki az anyja volt."
+   },
+   {
+    "n": "11. kérdés – a gyerekek",
+    "ask": "Sorold fel a négy gyermeket!",
+    "how": "Csak négy név kell.",
+    "steps": "Polüneikész, Eteoklész, Antigoné, Iszméné."
+   },
+   {
+    "n": "12. kérdés – dögvész",
+    "ask": "Mi volt a megoldás a jóslat szerint, és miért tragikus a nyomozás?",
+    "how": "Gondold végig: kit keres Oidipusz?",
+    "steps": "El kell űzni Laiosz gyilkosát. Tragikus, mert Oidipusz önmagát keresi, és önmagát átkozta meg."
+   },
+   {
+    "n": "13. kérdés – felismerés",
+    "ask": "Mit tett Teiresziász, és mit tett Iokaszté és Oidipusz?",
+    "how": "Három szereplő, három reakció.",
+    "steps": "Teiresziász felfedte az igazat (egy levél is megerősítette, hogy talált gyerek). Iokaszté öngyilkos lett, Oidipusz megvakíttatta magát, és elhagyta a várost."
+   },
+   {
+    "n": "14. kérdés – száműzetés",
+    "ask": "Ki kísérte, hol talált menedéket?",
+    "how": "Egy név, egy hely.",
+    "steps": "Antigoné kísérte; az attikai Kolónoszban talált menedéket."
+   },
+   {
+    "n": "15. kérdés – egyezség",
+    "ask": "Mi volt a megállapodás, és hogyan szegte meg Eteoklész?",
+    "how": "Megállapodás → szegés.",
+    "steps": "Felváltva uralkodnak évente; Eteoklész nem adta át a trónt, és száműzte testvérét."
+   },
+   {
+    "n": "16. kérdés – Polüneikész",
+    "ask": "Hová került, ki segítette?",
+    "how": "Hely + segítő.",
+    "steps": "Argoszba; feleségül vette a király lányát, apósa, Adrasztosz segítette a hadjáratban."
+   },
+   {
+    "n": "17. kérdés – párviadal",
+    "ask": "Mi lett a vége, ki lett a király, milyen rokona Iokasztének?",
+    "how": "Három rövid válasz.",
+    "steps": "Mindketten meghaltak; Kreón lett a király, Iokaszté testvére."
+   },
+   {
+    "n": "18. kérdés – a három dráma",
+    "ask": "Hogyan kapcsolódik a három dráma a történethez?",
+    "how": "Mindegyikhez egy mondatot írj.",
+    "steps": "Oidipusz Kolónoszban: Oidipusz menedéke és halála. Heten Thébai ellen: Polüneikész és a hét vezér támadása. Antigoné: a testvérek halála után, a temetési tilalomról."
+   }
+  ]
+ }
+}
